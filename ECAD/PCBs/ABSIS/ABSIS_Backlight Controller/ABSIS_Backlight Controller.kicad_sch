@@ -6,12 +6,10 @@
 	(paper "A3")
 	(title_block
 		(title "ABSIS Backlight Controller")
-		(date "2026-10-02")
+		(date "2026-12-16")
 		(rev "2.0.0")
 		(company "www.openhornet.com")
 		(comment 1 "License:  CC BY-NC-SA")
-		(comment 2 "1:  There are only 2 layers.")
-		(comment 3 "2:  Each layer requires a 2oz copper pour.")
 	)
 	(lib_symbols
 		(symbol "+5V_1"
@@ -9963,9 +9961,9 @@
 		)
 		(uuid "1943bc1f-cc05-45fb-843d-747c132330cd")
 	)
-	(text "1) This is a 4-Layer PCB\n\n2) Each layer requires a 2oz Copper pour.\n\n3) The 12V_Supply and Vin(+12V) symbols under PWR FLAGS depict 2 different\n   nets, but are ultimately tied together.  \n\n4)  Connections are standard 2.54mm pitch Pin Headers.  Pin Sockets\n    can be used in lieu of Pin Headers; dependent on what is\n    attached to the Arduino GIGA-R1.\n\n5)  5x - 1x08 Pin Headers\n    1x - 1x10 Pin Header\n    1x - 2x18 Pin Header\n\n6)  WARNING:  FOR POWER INPUT CONNECTOR J1,\n	The pinout for this board is not compatible with the prior MEGA2560 bsaed\n	controller.  Refer to the pinout diagram on the PCB silkscreen and/or the\n	schematic for correct pinouts.\n\n	Use mating connector: Molex 39-01-2105 with crimp terminals Molex 45750.\n	This connector requires high current compliant connectors\n	due to the total possible current draw of the LEDs.\n\n7)	The LED voltage select is on the back of the board from the Molex connectors.\n\n	WARNING: ONLY SELECT ON OPTION.  DAMAGE WILL OCCUR IS BOTH ARE SELECTED.\n	Flow a solder jumper over the pad that corresponds to the operating voltage\n	of the LED's you are using.  Some LEDs are multi voltage compliant, however,\n	not all LEDs are both 3.3v and 5v compliant. Refer to the LED datasheet to\n	confirm	which you have before first power-on.\n\n	If this jumper is left unsoldered, the LEDs will power on, but will not receive any\n	data from the controller.\n\n8)	I/O PIN ASSIGNMENTS\n\n	Channel 01 = 4  (Port J-8)\n	Channel 02 = 22 (Port J-12)\n	Channel 03 = 25 (Port J-0)\n	Channel 04 = 27 (Port J-1)\n	Channel 05 = 29 (Port J-2)\n	Channel 06 = 31 (Port J3)\n	Channel 07 = 33 (Port J4)\n	Channel 08 = 35 (Port J5)\n	Channel 09 = 37 (Port J6)\n	Channel 10 = 38 (Port J7)\n\n	Temp Led = 39\n\n	RS485 RX = 0\n	RS485 TX = 1\n\n	Fan 1 PWM = 32 (Port K-4)\n	Fan 2 PWM = 30 (Port K-3)\n\n	Fan 1 Tach = 5\n	Fan 2 Tach = 3\n\n	Temp Sensor = SDA, SCL\n"
+	(text "1) This is a 4-Layer PCB\n\n2) Each layer requires a 2oz Copper pour.\n\n3) The 12V_Supply and Vin(+12V) symbols under PWR FLAGS depict 2 different\n   nets, but are ultimately tied together.  \n\n4)  Connections are standard 2.54mm pitch Pin Headers.  Pin Sockets\n    can be used in lieu of Pin Headers; dependent on what is\n    attached to the Arduino GIGA-R1.\n\n5)  5x - 1x08 Pin Headers\n    1x - 1x10 Pin Header\n    1x - 2x18 Pin Header\n\n6)  WARNING:  FOR POWER INPUT CONNECTOR J1,\n	The pinout for this board is not compatible with the prior MEGA2560 bsaed\n	controller.  Refer to the pinout diagram on the PCB silkscreen and/or the\n	schematic for correct pinouts.\n\n	Use mating connector: Molex 39-01-2105 with crimp terminals Molex 45750.\n	This connector requires high current compliant connectors\n	due to the total possible current draw of the LEDs.\n\n7)	The LED voltage select is on the back of the board from the Molex connectors.\n\n	WARNING: ONLY SELECT ONE OPTION.  DAMAGE WILL OCCUR IS BOTH ARE SELECTED.\n	Flow a solder jumper over the pad that corresponds to the operating voltage\n	of the LED's you are using.  Some LEDs are multi voltage compliant, however,\n	not all LEDs are both 3.3v and 5v compliant. Refer to the LED datasheet to\n	confirm	which you have before first power-on.\n\n	If this jumper is left unsoldered, the LEDs will power on, but will not receive any\n	data from the controller.\n\n8)	I/O PIN ASSIGNMENTS\n\n	Channel 01 = 4  (Port J-8)\n	Channel 02 = 22 (Port J-12)\n	Channel 03 = 25 (Port J-0)\n	Channel 04 = 27 (Port J-1)\n	Channel 05 = 29 (Port J-2)\n	Channel 06 = 31 (Port J3)\n	Channel 07 = 33 (Port J4)\n	Channel 08 = 35 (Port J5)\n	Channel 09 = 37 (Port J6)\n	Channel 10 = 38 (Port J7)\n\n	Temp Led = 39\n\n	RS485 RX = 0\n	RS485 TX = 1\n\n	Fan 1 PWM = 32 (Port K-4)\n	Fan 2 PWM = 30 (Port K-3)\n\n	Fan 1 Tach = 5\n	Fan 2 Tach = 3\n\n	Temp Sensor = SDA, SCL\n\n9)	The BUS_IN connector only provides support for the RS-485 bus connections\n	The power and ground pins are not connected and do not need to be populated\n	in the connector.\n\n10)	Fan headers J11 and J12 are 12Vdc only.\n	Do not connect a 5Vdc fan; damage will occur."
 		(exclude_from_sim no)
-		(at 14.224 141.478 0)
+		(at 13.97 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20771,7 +20769,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 220.472 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -21374,6 +21372,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "LCSC" "C2671345"
+			(at 223.52 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "8"
@@ -22316,7 +22325,7 @@
 				)
 			)
 		)
-		(property "Value" "200k"
+		(property "Value" "200K"
 			(at 373.38 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23439,7 +23448,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10K"
 			(at 378.46 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23669,7 +23678,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 220.472 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -25401,7 +25410,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "10K"
 			(at 375.92 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27214,6 +27223,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "LCSC" "C404012"
+			(at 269.24 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
