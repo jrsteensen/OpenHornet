@@ -1,30 +1,62 @@
 Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
-D1,Green,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,87.913,18.038,180.0,top
-D2,Green,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,87.93,15.82,180.0,top
-D3,Red,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,87.955,11.97,180.0,top
-J1,Molex_Mini-fit_Jr._2x05,Molex_Mini-Fit_Jr_5566-10A2_2x05_P4.20mm_Vertical,8.18,19.54,-90.0,top
-J2,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,28.72,34.61,180.0,top
-J3,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,40.72,34.61,180.0,top
-J4,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,52.72,34.61,180.0,top
-J5,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,64.72,34.61,180.0,top
-J6,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,76.72,34.61,180.0,top
-J7,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,28.72,14.61,180.0,top
-J8,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,40.72,14.61,180.0,top
-J9,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,52.72,14.61,180.0,top
-J10,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,64.72,14.61,180.0,top
-J11,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,76.72,14.61,180.0,top
-J12,KK-254 1x04,Molex_KK-254_AE-6410-04A_1x04_P2.54mm_Vertical,4.154,40.74,90.0,top
-J13,KK-254 1x04,Molex_KK-254_AE-6410-04A_1x04_P2.54mm_Vertical,11.266,40.74,90.0,top
-J14,KK-254 1x05,Molex_KK-254_AE-6410-05A_1x05_P2.54mm_Vertical,88.75,34.64,90.0,top
-J15,PinHeader_1x08,PinHeader_1x08_P2.54mm_Vertical,36.815,2.54,270.0,bottom
-J16,PinHeader_1x08,PinHeader_1x08_P2.54mm_Vertical,59.675,2.54,270.0,bottom
-J17,PinHeader_1x08,PinHeader_1x08_P2.54mm_Vertical,82.535,2.54,270.0,bottom
-J18,PinHeader_1x10,PinHeader_1x10_P2.54mm_Vertical,30.221,50.8,270.0,bottom
-J19,PinHeader_1x08,PinHeader_1x08_P2.54mm_Vertical,54.595,50.8,270.0,bottom
-J20,PinHeader_1x08,PinHeader_1x08_P2.54mm_Vertical,77.455,50.8,270.0,bottom
-J21,PinHeader_2x18,PinHeader_2x18_P2.54mm_Vertical,95.255,29.195,180.0,bottom
-JP1,PinHeader_1x03,PinHeader_1x03_P2.54mm_Vertical,7.491,48.36,-90.0,top
-R1,2.2K,R_0603_1608Metric,89.53,8.93,90.0,top
-R2,4.7K,R_0603_1608Metric,87.925,8.93,90.0,top
-R3,2.2K,R_0603_1608Metric,86.32,8.93,90.0,top
-U1,"LM75AD,118",SOIC-8_3.9x4.9mm_P1.27mm,23.289,44.677,0.0,top
+C1,0.1uF,C_0603_1608Metric,90.51,25.57,90.0,top
+C2,0.1uF,C_0603_1608Metric,81.945,39.48,0.0,top
+C3,0.1uF,C_0603_1608Metric,42.1,45.58,-90.0,top
+C4,0.1uF,C_0603_1608Metric,23.77,40.355,180.0,top
+D1,Green,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,14.47,5.355,90.0,top
+D2,Green,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,17.72,5.355,90.0,top
+D3,Red,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,20.97,5.33,90.0,top
+D4,CDSOT23-SM712,CDSOT23-SM712,14.5325,43.93,0.0,top
+IC1,THVD1410DR,THVD1410DR,25.72,43.93,180.0,top
+J1,Molex_Mini-Fit_Plus_HCS_2x05,Molex_Mini-Fit_Jr_5566-10A2_2x05_P4.20mm_Vertical,6.97,15.58,-90.0,top
+J10,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,64.72,11.03,180.0,top
+J11,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,76.72,11.03,180.0,top
+J12,KK-254 1x04,Molex_KK-254_AE-6410-04A_1x04_P2.54mm_Vertical,66.72,44.25,180.0,top
+J13,KK-254 1x04,Molex_KK-254_AE-6410-04A_1x04_P2.54mm_Vertical,55.37,44.25,180.0,top
+J14,KK-254 1x05,Molex_KK-254_AE-6410-05A_1x05_P2.54mm_Vertical,88.14,11.38,90.0,top
+J15,PinHeader_1x08,PinHeader_1x08_P2.54mm_Vertical,36.83,2.54,270.0,bottom
+J16,PinHeader_1x08,PinHeader_1x08_P2.54mm_Vertical,59.69,2.54,270.0,bottom
+J17,PinHeader_1x08,PinHeader_1x08_P2.54mm_Vertical,82.55,2.54,270.0,bottom
+J18,PinHeader_1x10,PinHeader_1x10_P2.54mm_Vertical,30.226,50.8,270.0,bottom
+J19,PinHeader_1x08,PinHeader_1x08_P2.54mm_Vertical,54.61,50.8,270.0,bottom
+J2,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,28.693786,29.551103,180.0,top
+J20,PinHeader_1x08,PinHeader_1x08_P2.54mm_Vertical,77.47,50.8,270.0,bottom
+J21,PinHeader_2x18,PinHeader_2x18_P2.54mm_Vertical,95.25,29.21,180.0,bottom
+J22,Mini-Fit Jr. 2x03,Molex_Mini-Fit_Jr_5566-06A2_2x03_P4.20mm_Vertical,7.02,41.83,-90.0,top
+J3,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,40.693786,29.551103,180.0,top
+J4,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,52.693786,29.551103,180.0,top
+J5,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,64.693786,29.551103,180.0,top
+J6,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,76.693786,29.551103,180.0,top
+J7,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,28.72,11.03,180.0,top
+J8,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,40.72,11.03,180.0,top
+J9,Mini-Fit Jr. 2x02,Molex_Mini-Fit_Jr_5566-04A_2x02_P4.20mm_Vertical,52.72,11.03,180.0,top
+JP3,5v,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,84.77,9.56,270.0,bottom
+JP4,3.3v,SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,82.17,9.63,270.0,bottom
+LOGO1,LOGO,LOGO_OH_Text_Small,59.22,38.83,0.0,bottom
+MH1,M3 / 3.2mm,MountingHole_3.2mm_M3_DIN965,15.24,50.8,0.0,bottom
+MH2,M3 / 3.2mm,MountingHole_3.2mm_M3_DIN965,96.52,2.54,0.0,bottom
+MH3,M3 / 3.2mm,MountingHole_3.2mm_M3_DIN965,90.17,50.8,0.0,bottom
+R1,2.2K,R_0603_1608Metric,14.47,2.105,90.0,top
+R12,120,R_0603_1608Metric,86.12,21.53,-90.0,top
+R13,120,R_0603_1608Metric,77.57,38.33,180.0,top
+R14,120,R_0603_1608Metric,77.57,39.83,180.0,top
+R15,120,R_0603_1608Metric,84.57,21.53,-90.0,top
+R16,10K,R_0603_1608Metric,35.19,48.03,0.0,top
+R17,10K,R_0603_1608Metric,38.34,48.03,0.0,top
+R18,200K,R_0603_1608Metric,37.44,40.88,0.0,top
+R19,10K,R_0603_1608Metric,27.52,40.355,180.0,top
+R2,4.7K,R_0603_1608Metric,17.72,2.105,90.0,top
+R20,10K,R_0603_1608Metric,25.7575,47.48,0.0,top
+R21,10,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,18.1325,42.98,180.0,top
+R22,10,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,18.1325,44.88,180.0,top
+R23,120,R_0603_1608Metric,20.97,43.93,-90.0,top
+R3,2.2K,R_0603_1608Metric,20.97,2.08,90.0,top
+R4,120,R_0603_1608Metric,83.02,21.53,-90.0,top
+R5,120,R_0603_1608Metric,77.57,41.33,180.0,top
+R6,120,R_0603_1608Metric,80.62,21.53,-90.0,top
+R7,120,R_0603_1608Metric,77.57,42.83,180.0,top
+R8,120,R_0603_1608Metric,79.07,21.53,-90.0,top
+R9,120,R_0603_1608Metric,77.57,44.33,180.0,top
+U1,"LM75AD,118",SOIC-8_3.9x4.9mm_P1.27mm,37.42,44.48,270.0,top
+U2,SN74LV8T245PWR,TSSOP20_PW_TEX,84.12,43.93,180.0,top
+U3,SN74LV8T245PWR,TSSOP20_PW_TEX,85.97,27.73,-90.0,top
