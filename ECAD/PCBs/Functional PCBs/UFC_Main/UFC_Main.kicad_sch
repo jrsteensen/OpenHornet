@@ -17507,7 +17507,7 @@
 		(uuid "5590586e-c961-4b58-960f-7c5bb15e1298")
 	)
 	(junction
-		(at 203.835 259.08)
+		(at 203.962 259.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "55e86d28-a894-48f3-852c-0a7f8d5b1f69")
@@ -22772,7 +22772,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.835 257.81) (xy 203.835 259.08)
+			(xy 203.962 257.81) (xy 203.962 259.08)
 		)
 		(stroke
 			(width 0)
@@ -23372,16 +23372,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.835 252.095) (xy 204.47 252.095)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "702d28ed-90e1-4c4d-bb34-7ab5e6c797f3")
-	)
-	(wire
-		(pts
 			(xy 204.47 85.725) (xy 179.07 85.725)
 		)
 		(stroke
@@ -23712,7 +23702,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.835 259.08) (xy 194.31 259.08)
+			(xy 194.31 259.08) (xy 207.01 259.08)
 		)
 		(stroke
 			(width 0)
@@ -26752,16 +26742,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.835 252.095) (xy 203.835 252.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c22c8876-c3dc-4935-940e-a5aff79cecf7")
-	)
-	(wire
-		(pts
 			(xy 505.46 366.395) (xy 509.27 366.395)
 		)
 		(stroke
@@ -28012,16 +27992,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.835 259.08) (xy 207.01 259.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de964e15-0edc-4db0-be86-b42c6b2ff3af")
-	)
-	(wire
-		(pts
 			(xy 340.36 486.41) (xy 342.9 486.41)
 		)
 		(stroke
@@ -28942,7 +28912,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 252.095) (xy 204.47 251.46)
+			(xy 203.962 251.206) (xy 203.962 252.73)
 		)
 		(stroke
 			(width 0)
@@ -35939,9 +35909,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005a3eb27c")
 		(property "Reference" "MK1"
@@ -36012,9 +35982,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005a3eca9a")
 		(property "Reference" "MK2"
@@ -36085,9 +36055,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005a3ecc02")
 		(property "Reference" "MK3"
@@ -36158,9 +36128,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005a3ecd67")
 		(property "Reference" "MK4"
@@ -36389,7 +36359,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "00000000-0000-0000-0000-00005fc341f3")
@@ -36544,7 +36514,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "00000000-0000-0000-0000-00005fc341f6")
 		(property "Reference" "TP1"
@@ -36620,9 +36590,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000601b80ba")
 		(property "Reference" "POT1"
@@ -36695,9 +36665,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000601e5950")
 		(property "Reference" "POT2"
@@ -36770,9 +36740,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000601e5b1b")
 		(property "Reference" "POT3"
@@ -36845,9 +36815,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000601e607b")
 		(property "Reference" "MK5"
@@ -36989,6 +36959,28 @@
 				)
 			)
 		)
+		(property "Manufacturer PN" "GN1640T"
+			(at 328.93 523.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GN1640T"
+			(at 328.93 523.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5007399f-4558-44f7-91d3-c0a3d56738c7")
 		)
@@ -37088,9 +37080,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000630841a0")
 		(property "Reference" "DS7"
@@ -37187,9 +37179,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000063098645")
 		(property "Reference" "DS8"
@@ -37619,6 +37611,28 @@
 				)
 			)
 		)
+		(property "Manufacturer PN" "GN1640T"
+			(at 328.93 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GN1640T"
+			(at 328.93 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "673b4036-55a7-4101-96de-edd464e2bb43")
 		)
@@ -37718,9 +37732,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000063d04bab")
 		(property "Reference" "DS3"
@@ -37745,7 +37759,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "OH_Footprints:UFCOptionDigitV3"
+		(property "Footprint" "OH_Footprints:UFCOptionDigitV4"
 			(at 435.61 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -37859,9 +37873,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000063d0fc17")
 		(property "Reference" "DS2"
@@ -37886,7 +37900,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "OH_Footprints:UFCOptionDigitV3"
+		(property "Footprint" "OH_Footprints:UFCOptionDigitV4"
 			(at 435.61 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -38561,6 +38575,28 @@
 				)
 			)
 		)
+		(property "Manufacturer PN" "GN1640T"
+			(at 328.93 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GN1640T"
+			(at 328.93 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0acde69f-5d58-4aa1-bfbe-b08577a3cd5f")
 		)
@@ -38660,9 +38696,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000065100800")
 		(property "Reference" "DS5"
@@ -38687,7 +38723,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "OH_Footprints:UFCOptionDigitV3"
+		(property "Footprint" "OH_Footprints:UFCOptionDigitV4"
 			(at 435.61 321.31 0)
 			(hide yes)
 			(show_name no)
@@ -38801,9 +38837,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006510080a")
 		(property "Reference" "DS4"
@@ -38828,7 +38864,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "OH_Footprints:UFCOptionDigitV3"
+		(property "Footprint" "OH_Footprints:UFCOptionDigitV4"
 			(at 435.61 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -39011,6 +39047,28 @@
 				)
 			)
 		)
+		(property "Manufacturer PN" "GN1640T"
+			(at 330.2 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GN1640T"
+			(at 330.2 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "20748a8c-54f8-4b56-bf5b-531f4f1daa9a")
 		)
@@ -39110,9 +39168,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000065813b82")
 		(property "Reference" "DS6"
@@ -39137,7 +39195,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "OH_Footprints:UFCOptionDigitV3"
+		(property "Footprint" "OH_Footprints:UFCOptionDigitV4"
 			(at 435.61 383.54 0)
 			(hide yes)
 			(show_name no)
@@ -39330,9 +39388,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006713f554")
 		(property "Reference" "BL1"
@@ -39413,9 +39471,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006713fa22")
 		(property "Reference" "DS1"
@@ -39627,6 +39685,28 @@
 			)
 		)
 		(property "LCSC" "C7532"
+			(at 425.45 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer PN" "HT1621B"
+			(at 425.45 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "HT1621B"
 			(at 425.45 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -40589,9 +40669,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "00000000-0000-0000-0000-00006d3e3331")
@@ -40605,8 +40685,9 @@
 				)
 			)
 		)
-		(property "Value" "AP KB"
+		(property "Value" "DZ254R-22-06-63"
 			(at 825.5 96.7011 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40638,6 +40719,27 @@
 			)
 		)
 		(property "Description" ""
+			(at 824.23 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "AP KB"
+			(at 825.5 96.7011 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2935918"
 			(at 824.23 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -40831,9 +40933,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006d46ad5a")
 		(property "Reference" "J2"
@@ -40847,8 +40949,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ENC1"
+		(property "Value" "PH2.54-01-04PZD"
 			(at 821.182 79.9846 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40881,6 +40984,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 819.15 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "ENC1"
+			(at 821.182 79.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C7501582"
 			(at 819.15 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -40994,9 +41119,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006d51e116")
 		(property "Reference" "J7"
@@ -41010,8 +41135,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ENC2"
+		(property "Value" "PH2.54-01-04PZD"
 			(at 844.042 79.9846 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41044,6 +41170,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 842.01 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "ENC2"
+			(at 844.042 79.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C7501582"
 			(at 842.01 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -41157,9 +41305,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006d5fdd02")
 		(property "Reference" "J9"
@@ -41173,8 +41321,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ADF SW"
+		(property "Value" "PH2.54-01-03PZD"
 			(at 802.132 107.9246 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41207,6 +41356,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 800.1 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "ADF SW"
+			(at 802.132 107.9246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C7501581"
 			(at 800.1 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -41317,9 +41488,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006d665c1c")
 		(property "Reference" "J3"
@@ -41333,8 +41504,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "VOL1"
+		(property "Value" "PH2.54-01-03PZD"
 			(at 207.772 237.4646 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41367,6 +41539,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 205.74 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "VOL1"
+			(at 207.772 237.4646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C7501581"
 			(at 205.74 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -41477,9 +41671,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006d74a81c")
 		(property "Reference" "J8"
@@ -41493,8 +41687,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "VOL2"
+		(property "Value" "PH2.54-01-03PZD"
 			(at 234.442 237.4646 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41527,6 +41722,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 232.41 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "VOL2"
+			(at 234.442 237.4646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C7501581"
 			(at 232.41 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -41637,9 +41854,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006d77ae04")
 		(property "Reference" "J4"
@@ -41653,8 +41870,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BRT"
+		(property "Value" "PH2.54-01-03PZD"
 			(at 261.112 237.4646 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41687,6 +41905,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 259.08 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "BRT"
+			(at 261.112 237.4646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C7501581"
 			(at 259.08 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -41798,9 +42038,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006da182d5")
 		(property "Reference" "J1"
@@ -41814,8 +42054,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "EXT_PWR"
+		(property "Value" "PH2.54-01-02PZD"
 			(at 676.783 67.9196 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41848,6 +42089,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 678.815 65.405 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "EXT_PWR"
+			(at 676.783 67.9196 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C7501580"
 			(at 678.815 65.405 0)
 			(hide yes)
 			(show_name no)
@@ -42033,9 +42296,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00006dd06181")
 		(property "Reference" "MC1"
@@ -42058,7 +42321,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OH_Footprints:S2_MINI"
+		(property "Footprint" "OH_Footprints:S3_MINI"
 			(at 829.31 19.05 0)
 			(hide yes)
 			(show_name no)
@@ -43887,9 +44150,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000700da424")
 		(property "Reference" "J6"
@@ -43903,8 +44166,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "HUD BIT"
+		(property "Value" "PH2.54-01-04PZD"
 			(at 802.132 95.2246 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43937,6 +44201,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 800.1 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "HUD BIT"
+			(at 802.132 95.2246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C7501582"
 			(at 800.1 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -44281,7 +44567,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "00000000-0000-0000-0000-000070574a77")
 		(property "Reference" "TP3"
@@ -44360,7 +44646,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "00000000-0000-0000-0000-000070574a8b")
 		(property "Reference" "TP4"
@@ -44452,7 +44738,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 499.745 289.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44463,7 +44749,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 499.745 303.53 0)
 			(hide yes)
 			(show_name no)
@@ -44520,7 +44806,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 498.475 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -44910,7 +45196,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 614.045 289.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44921,7 +45207,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 614.045 303.53 0)
 			(hide yes)
 			(show_name no)
@@ -44978,7 +45264,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 612.775 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -45093,6 +45379,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "Manufacturer PN" "ADR5040ARTZ"
+			(at 234.95 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "ADR5040ARTZ"
+			(at 234.95 267.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "3"
@@ -45293,7 +45601,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 518.795 324.485 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45304,7 +45612,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 518.795 338.455 0)
 			(hide yes)
 			(show_name no)
@@ -45361,7 +45669,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 517.525 330.835 0)
 			(hide yes)
 			(show_name no)
@@ -45421,7 +45729,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 558.165 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45432,7 +45740,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 558.165 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -45489,7 +45797,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 556.895 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -45549,7 +45857,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 595.63 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45560,7 +45868,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 595.63 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -45617,7 +45925,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 594.36 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -45830,7 +46138,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 557.53 254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45841,7 +46149,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 557.53 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -45898,7 +46206,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 556.26 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -46033,7 +46341,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 520.7 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46044,7 +46352,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 520.7 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -46101,7 +46409,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 519.43 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -46161,7 +46469,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 501.015 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46172,7 +46480,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 501.015 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -46229,7 +46537,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 499.745 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -46289,7 +46597,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 518.795 289.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46300,7 +46608,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 518.795 303.53 0)
 			(hide yes)
 			(show_name no)
@@ -46357,7 +46665,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 517.525 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -46484,6 +46792,17 @@
 				)
 			)
 		)
+		(property "Manufacturer PN" "ADS1115IDGSR"
+			(at 184.15 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "58e76b46-2695-43b1-9243-d7fa13ce3838")
 		)
@@ -46545,8 +46864,9 @@
 				)
 			)
 		)
-		(property "Value" "EXT PWR"
+		(property "Value" "19-217/GHC-YR1S2/6T"
 			(at 692.15 77.47 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -46577,7 +46897,17 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "EXT PWR"
+			(at 691.388 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2986059"
 			(at 690.88 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -46588,7 +46918,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72043"
+		(property "PN" "19-217/GHC-YR1S2/6T"
 			(at 690.88 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -46599,18 +46929,7 @@
 				)
 			)
 		)
-		(property "PN" "19-217/GHC-YR1S2/3T"
-			(at 690.88 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer PN" "19-217/GHC-YR1S2/3T"
+		(property "Manufacturer PN" "19-217/GHC-YR1S2/6T"
 			(at 690.88 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -47021,7 +47340,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1cbfd487-b7be-4851-9b8a-bbc7ecdf0cd7")
 		(property "Reference" "D38"
 			(at 836.6125 171.9412 0)
@@ -47033,8 +47351,9 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V_PWR"
+		(property "Value" "19-217/GHC-YR1S2/6T"
 			(at 836.6125 174.4781 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47065,7 +47384,17 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+3.3V_PWR"
+			(at 835.914 174.498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2986059"
 			(at 835.025 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -47076,7 +47405,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72043"
+		(property "PN" "19-217/GHC-YR1S2/6T"
 			(at 835.025 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -47087,18 +47416,7 @@
 				)
 			)
 		)
-		(property "PN" "19-217/GHC-YR1S2/3T"
-			(at 835.025 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer PN" "19-217/GHC-YR1S2/3T"
+		(property "Manufacturer PN" "19-217/GHC-YR1S2/6T"
 			(at 835.025 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -47340,7 +47658,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 538.48 254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47351,7 +47669,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 538.48 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -47408,7 +47726,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 537.21 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -47951,7 +48269,7 @@
 	(symbol
 		(lib_name "+3V3_1")
 		(lib_id "power:+3V3")
-		(at 204.47 251.46 0)
+		(at 203.962 251.206 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -47961,7 +48279,7 @@
 		(dnp no)
 		(uuid "25d2101b-1787-40f2-b2c4-c9b6a9d6767b")
 		(property "Reference" "#PWR0120"
-			(at 204.47 255.27 0)
+			(at 203.962 255.016 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47972,7 +48290,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 204.4804 247.8302 0)
+			(at 203.9724 247.5762 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47982,7 +48300,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 204.47 251.46 0)
+			(at 203.962 251.206 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47993,7 +48311,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 251.46 0)
+			(at 203.962 251.206 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48004,7 +48322,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 204.47 251.46 0)
+			(at 203.962 251.206 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48048,7 +48366,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 577.85 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48059,7 +48377,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 577.85 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -48116,7 +48434,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 576.58 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -48251,7 +48569,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 520.065 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48262,7 +48580,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 520.065 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -48319,7 +48637,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 518.795 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -48359,7 +48677,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 203.835 255.27 0)
+		(at 203.962 255.27 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -48370,7 +48688,7 @@
 		(dnp no)
 		(uuid "28df82c3-ee60-49ec-8c63-469adb0ee37b")
 		(property "Reference" "R17"
-			(at 205.3336 254.1016 0)
+			(at 205.4606 254.1016 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -48380,8 +48698,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7K"
-			(at 205.3336 256.413 0)
+		(property "Value" "4.7k"
+			(at 205.4606 256.413 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -48392,7 +48710,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 203.835 255.27 0)
+			(at 203.962 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48403,7 +48721,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf"
-			(at 203.835 255.27 0)
+			(at 203.962 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48414,7 +48732,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 203.835 255.27 0)
+			(at 203.962 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48425,7 +48743,7 @@
 			)
 		)
 		(property "LCSC" "C23162"
-			(at 203.835 255.27 0)
+			(at 203.962 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48436,7 +48754,7 @@
 			)
 		)
 		(property "PN" "0603WAF4701T5E"
-			(at 203.835 255.27 0)
+			(at 203.962 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48447,7 +48765,7 @@
 			)
 		)
 		(property "Manufacturer PN" "0603WAF4701T5E"
-			(at 203.835 255.27 0)
+			(at 203.962 255.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48494,7 +48812,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 557.53 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48505,7 +48823,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 557.53 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -48562,7 +48880,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 556.26 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -48622,7 +48940,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 539.75 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48633,7 +48951,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 539.75 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -48690,7 +49008,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 538.48 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -48750,7 +49068,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 520.7 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48761,7 +49079,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 520.7 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -48818,7 +49136,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 519.43 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -48878,7 +49196,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 501.65 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48889,7 +49207,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 501.65 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -48946,7 +49264,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 500.38 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -49286,7 +49604,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 594.36 360.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49297,7 +49615,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 594.36 374.015 0)
 			(hide yes)
 			(show_name no)
@@ -49354,7 +49672,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 593.09 366.395 0)
 			(hide yes)
 			(show_name no)
@@ -49475,9 +49793,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "314d4a01-6438-47b0-bc92-5c107d1327da")
 		(property "Reference" "J12"
@@ -49647,7 +49965,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 558.8 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49658,7 +49976,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 558.8 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -49715,7 +50033,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 557.53 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -49993,7 +50311,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10"
+		(property "Value" "33"
 			(at 337.5914 54.5521 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50015,7 +50333,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.te.com/usa-en/product-1-2176230-4.datasheet.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2907581.pdf?spm=wm.sxq.inf.ggs___wm.fly.bg.0.cbh&lcsc_vid=QQJeU1JUEVdbXwcCTwReVlYCQQdXBAIHRQRbU1RXTlQxVlNfQFdYX1NfR1JbVTsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slRVFXVlNIHxUDCw%3D%3D"
 			(at 339.09 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -50037,7 +50355,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2907581"
 			(at 339.09 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -50048,7 +50366,7 @@
 				)
 			)
 		)
-		(property "PN" "352210RJT"
+		(property "PN" "FRC2512J330 TS"
 			(at 339.09 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -50059,7 +50377,7 @@
 				)
 			)
 		)
-		(property "Manufacturer PN" "352210RJT"
+		(property "Manufacturer PN" "FRC2512J330 TS"
 			(at 339.09 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -50107,7 +50425,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 537.21 395.605 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50118,7 +50436,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 537.21 409.575 0)
 			(hide yes)
 			(show_name no)
@@ -50175,7 +50493,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 535.94 401.955 0)
 			(hide yes)
 			(show_name no)
@@ -50235,7 +50553,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 498.475 431.165 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50246,7 +50564,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 498.475 445.135 0)
 			(hide yes)
 			(show_name no)
@@ -50303,7 +50621,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 497.205 437.515 0)
 			(hide yes)
 			(show_name no)
@@ -50363,7 +50681,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 481.965 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50374,7 +50692,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 481.965 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -50431,7 +50749,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 480.695 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -50477,7 +50795,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "34c87121-6320-405d-9d43-321bb6b20e6d")
@@ -51179,7 +51497,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 556.895 324.485 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51190,7 +51508,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 556.895 338.455 0)
 			(hide yes)
 			(show_name no)
@@ -51247,7 +51565,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 555.625 330.835 0)
 			(hide yes)
 			(show_name no)
@@ -51307,7 +51625,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 577.85 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51318,7 +51636,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 577.85 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -51375,7 +51693,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 576.58 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -51570,7 +51888,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 614.045 324.485 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51581,7 +51899,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 614.045 338.455 0)
 			(hide yes)
 			(show_name no)
@@ -51638,7 +51956,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 612.775 330.835 0)
 			(hide yes)
 			(show_name no)
@@ -51685,7 +52003,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "3a1f2522-9337-41a5-98c4-ed1359919574")
 		(property "Reference" "TP20"
@@ -51933,7 +52251,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 575.31 360.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51944,7 +52262,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 575.31 374.015 0)
 			(hide yes)
 			(show_name no)
@@ -52001,7 +52319,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 574.04 366.395 0)
 			(hide yes)
 			(show_name no)
@@ -52136,7 +52454,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 481.965 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52147,7 +52465,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 481.965 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -52204,7 +52522,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 480.695 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -52501,7 +52819,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 500.38 254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52512,7 +52830,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 500.38 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -52569,7 +52887,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 499.11 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -52704,7 +53022,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 576.58 254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52715,7 +53033,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 576.58 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -52772,7 +53090,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 575.31 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -53048,9 +53366,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "4513f21a-392b-4d66-ac87-ce3ceefd2f00")
 		(property "Reference" "RV2"
@@ -53237,8 +53555,8 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
+		(in_pos_files no)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b643c46-b530-4448-9526-7fb4a7f60fa8")
 		(property "Reference" "JP1"
@@ -53331,7 +53649,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 594.36 395.605 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53342,7 +53660,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 594.36 409.575 0)
 			(hide yes)
 			(show_name no)
@@ -53399,7 +53717,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 593.09 401.955 0)
 			(hide yes)
 			(show_name no)
@@ -53459,7 +53777,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 576.58 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53470,7 +53788,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 576.58 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -53527,7 +53845,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 575.31 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -53915,7 +54233,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 575.945 289.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53926,7 +54244,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 575.945 303.53 0)
 			(hide yes)
 			(show_name no)
@@ -53983,7 +54301,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 574.675 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -54361,7 +54679,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "52aaed19-bbbf-414b-b3ac-9c83b6fae11d")
@@ -54588,6 +54906,28 @@
 				)
 			)
 		)
+		(property "Manufacturer PN" "GN1640T"
+			(at 328.93 416.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GN1640T"
+			(at 328.93 416.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "18d5d993-f4cd-4350-b3ee-8c419cbfb529")
 		)
@@ -54765,9 +55105,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "5597c2e8-4a6d-40b7-b755-b7aae9a8fd35")
 		(property "Reference" "RV1"
@@ -54847,6 +55187,28 @@
 				)
 			)
 		)
+		(property "LCSC" "C49190513"
+			(at 339.09 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ALT" "C116280"
+			(at 339.09 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a6f8c882-9441-41f5-9995-ed15988d5bd4")
 		)
@@ -54887,7 +55249,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2N7002"
+		(property "Value" "AO3400A"
 			(at 329.057 64.7773 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54911,7 +55273,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C20917.pdf?spm=wm.sxq.inf.ggs___wm.fly.bg.0.cbh&lcsc_vid=QQJeU1JUEVdbXwcCTwReVlYCQQdXBAIHRQRbU1RXTlQxVlNfQFdYX1FeRVNbXzsOAxUeFF5JWBYZEEoKFBINSQcJGk4eFQsCAgIaSgADAwAHC0slT1RaUkoOAwwC"
 			(at 323.85 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -54934,7 +55296,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C8545"
+		(property "LCSC" "C20917"
 			(at 323.85 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -54945,7 +55307,7 @@
 				)
 			)
 		)
-		(property "PN" "2N7002"
+		(property "PN" "AO3400A"
 			(at 323.85 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -54956,7 +55318,7 @@
 				)
 			)
 		)
-		(property "Manufacturer PN" "2N7002"
+		(property "Manufacturer PN" "AO3400A"
 			(at 323.85 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -55674,7 +56036,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 613.41 395.605 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55685,7 +56047,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 613.41 409.575 0)
 			(hide yes)
 			(show_name no)
@@ -55742,7 +56104,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 612.14 401.955 0)
 			(hide yes)
 			(show_name no)
@@ -55955,7 +56317,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 537.845 324.485 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55966,7 +56328,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 537.845 338.455 0)
 			(hide yes)
 			(show_name no)
@@ -56023,7 +56385,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 536.575 330.835 0)
 			(hide yes)
 			(show_name no)
@@ -56083,7 +56445,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 575.31 395.605 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56094,7 +56456,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 575.31 409.575 0)
 			(hide yes)
 			(show_name no)
@@ -56151,7 +56513,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 574.04 401.955 0)
 			(hide yes)
 			(show_name no)
@@ -56211,7 +56573,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 501.65 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56222,7 +56584,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 501.65 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -56279,7 +56641,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 500.38 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -56323,9 +56685,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "6631db2c-0e9a-46df-927f-cecd7daeab31")
 		(property "Reference" "J10"
@@ -56538,7 +56900,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "67908939-6ed5-46e7-8082-94791fbb4871")
 		(property "Reference" "D37"
 			(at 836.6125 161.7812 0)
@@ -56550,8 +56911,9 @@
 				)
 			)
 		)
-		(property "Value" "+5V_PWR"
+		(property "Value" "19-217/GHC-YR1S2/6T"
 			(at 836.6125 164.3181 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -56582,7 +56944,17 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "+5V_PWR"
+			(at 836.422 164.084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2986059"
 			(at 835.025 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -56593,7 +56965,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C72043"
+		(property "PN" "19-217/GHC-YR1S2/6T"
 			(at 835.025 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -56604,18 +56976,7 @@
 				)
 			)
 		)
-		(property "PN" "19-217/GHC-YR1S2/3T"
-			(at 835.025 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer PN" "19-217/GHC-YR1S2/3T"
+		(property "Manufacturer PN" "19-217/GHC-YR1S2/6T"
 			(at 835.025 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -56663,7 +57024,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 615.315 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56674,7 +57035,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 615.315 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -56731,7 +57092,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 614.045 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -57141,7 +57502,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "69fc3d79-74ec-4ec1-96fc-14478d086269")
@@ -57221,7 +57582,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "6a4862df-9d26-4f7e-b928-788ef153fb7f")
 		(property "Reference" "TP5"
@@ -57911,7 +58272,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 499.11 395.605 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57922,7 +58283,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 499.11 409.575 0)
 			(hide yes)
 			(show_name no)
@@ -57979,7 +58340,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 497.84 401.955 0)
 			(hide yes)
 			(show_name no)
@@ -58151,7 +58512,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 596.265 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58162,7 +58523,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 596.265 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -58219,7 +58580,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 594.995 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -58279,7 +58640,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 594.995 324.485 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58290,7 +58651,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 594.995 338.455 0)
 			(hide yes)
 			(show_name no)
@@ -58347,7 +58708,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 593.725 330.835 0)
 			(hide yes)
 			(show_name no)
@@ -58488,7 +58849,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 593.725 431.165 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58499,7 +58860,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 593.725 445.135 0)
 			(hide yes)
 			(show_name no)
@@ -58556,7 +58917,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 592.455 437.515 0)
 			(hide yes)
 			(show_name no)
@@ -58751,7 +59112,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7K"
+		(property "Value" "4.7k"
 			(at 195.3514 275.463 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59023,7 +59384,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 556.26 360.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59034,7 +59395,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 556.26 374.015 0)
 			(hide yes)
 			(show_name no)
@@ -59091,7 +59452,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 554.99 366.395 0)
 			(hide yes)
 			(show_name no)
@@ -59226,7 +59587,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 556.895 289.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59237,7 +59598,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 556.895 303.53 0)
 			(hide yes)
 			(show_name no)
@@ -59294,7 +59655,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 555.625 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -59454,7 +59815,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "78a68aea-f9fa-4639-9de4-52aff3c02b44")
@@ -60560,7 +60921,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 615.315 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60571,7 +60932,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 615.315 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -60628,7 +60989,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 614.045 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -60688,7 +61049,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 517.525 431.165 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60699,7 +61060,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 517.525 445.135 0)
 			(hide yes)
 			(show_name no)
@@ -60756,7 +61117,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 516.255 437.515 0)
 			(hide yes)
 			(show_name no)
@@ -61095,7 +61456,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 615.95 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61106,7 +61467,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 615.95 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -61163,7 +61524,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 614.68 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -61516,7 +61877,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 482.6 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61527,7 +61888,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 482.6 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -61584,7 +61945,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 481.33 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -61644,7 +62005,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 536.575 431.165 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61655,7 +62016,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 536.575 445.135 0)
 			(hide yes)
 			(show_name no)
@@ -61712,7 +62073,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 535.305 437.515 0)
 			(hide yes)
 			(show_name no)
@@ -61772,7 +62133,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 501.015 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61783,7 +62144,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 501.015 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -61840,7 +62201,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 499.745 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -62115,7 +62476,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 499.11 360.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62126,7 +62487,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 499.11 374.015 0)
 			(hide yes)
 			(show_name no)
@@ -62183,7 +62544,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 497.84 366.395 0)
 			(hide yes)
 			(show_name no)
@@ -62243,7 +62604,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 481.33 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62254,7 +62615,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 481.33 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -62311,7 +62672,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 480.06 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -62414,6 +62775,28 @@
 			)
 		)
 		(property "LCSC" "C2758330"
+			(at 327.66 303.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer PN" "GN1640T"
+			(at 327.66 303.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GN1640T"
 			(at 327.66 303.53 0)
 			(hide yes)
 			(show_name no)
@@ -62539,7 +62922,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 596.265 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62550,7 +62933,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 596.265 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -62607,7 +62990,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 594.995 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -62745,7 +63128,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 519.43 254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62756,7 +63139,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 519.43 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -62813,7 +63196,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 518.16 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -63012,7 +63395,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "9bd35780-70dc-4253-8f8d-a93a2106c2d0")
@@ -63105,7 +63488,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 539.115 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63116,7 +63499,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 539.115 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -63173,7 +63556,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 537.845 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -63286,6 +63669,28 @@
 				)
 			)
 		)
+		(property "Manufacturer PN" "GN1640T"
+			(at 328.93 477.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GN1640T"
+			(at 328.93 477.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "28643a5b-0625-47ea-8b62-af8253cb8c82")
 		)
@@ -63388,7 +63793,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "9c9381f9-f7ad-482b-ad4f-3ccc4be097dd")
 		(property "Reference" "TP21"
@@ -63692,7 +64097,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 501.015 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63703,7 +64108,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 501.015 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -63760,7 +64165,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 499.745 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -63935,7 +64340,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 539.115 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63946,7 +64351,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 539.115 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -64003,7 +64408,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 537.845 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -64448,7 +64853,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 500.38 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64459,7 +64864,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 500.38 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -64516,7 +64921,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 499.11 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -64786,7 +65191,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 577.215 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64797,7 +65202,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 577.215 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -64854,7 +65259,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 575.945 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -65168,7 +65573,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 537.845 289.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65179,7 +65584,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 537.845 303.53 0)
 			(hide yes)
 			(show_name no)
@@ -65236,7 +65641,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 536.575 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -65671,7 +66076,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 577.215 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65682,7 +66087,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 577.215 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -65739,7 +66144,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 575.945 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -65880,7 +66285,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 558.8 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65891,7 +66296,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 558.8 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -65948,7 +66353,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 557.53 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -66008,7 +66413,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 596.9 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66019,7 +66424,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 596.9 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -66076,7 +66481,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 595.63 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -66136,7 +66541,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 575.945 324.485 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66147,7 +66552,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 575.945 338.455 0)
 			(hide yes)
 			(show_name no)
@@ -66204,7 +66609,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 574.675 330.835 0)
 			(hide yes)
 			(show_name no)
@@ -66731,9 +67136,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b0ca73ce-1ad1-438c-a1c0-0ede75193911")
 		(property "Reference" "J11"
@@ -66971,8 +67376,8 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
+		(in_pos_files no)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b31fafe5-c7af-4aa3-b825-51130902267c")
 		(property "Reference" "JP2"
@@ -67243,7 +67648,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "b9019ee6-c429-4eee-aa29-67981b656383")
@@ -67473,7 +67878,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 537.21 360.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67484,7 +67889,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 537.21 374.015 0)
 			(hide yes)
 			(show_name no)
@@ -67541,7 +67946,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 535.94 366.395 0)
 			(hide yes)
 			(show_name no)
@@ -67601,7 +68006,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 539.115 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67612,7 +68017,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 539.115 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -67669,7 +68074,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 537.845 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -67729,7 +68134,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 596.9 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67740,7 +68145,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 596.9 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -67797,7 +68202,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 595.63 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -67857,7 +68262,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 577.215 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67868,7 +68273,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 577.215 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -67925,7 +68330,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 575.945 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -67985,7 +68390,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 480.06 395.605 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67996,7 +68401,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 480.06 409.575 0)
 			(hide yes)
 			(show_name no)
@@ -68053,7 +68458,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 478.79 401.955 0)
 			(hide yes)
 			(show_name no)
@@ -68113,7 +68518,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 519.43 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68124,7 +68529,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 519.43 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -68181,7 +68586,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 518.16 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -68284,6 +68689,28 @@
 			)
 		)
 		(property "LCSC" "C2758330"
+			(at 328.93 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer PN" "GN1640T"
+			(at 328.93 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GN1640T"
 			(at 328.93 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -68490,7 +68917,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 558.165 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68501,7 +68928,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 558.165 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -68558,7 +68985,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 556.895 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -68869,7 +69296,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 520.065 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68880,7 +69307,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 520.065 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -68937,7 +69364,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 518.795 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -68997,7 +69424,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 631.825 431.165 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69008,7 +69435,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 631.825 445.135 0)
 			(hide yes)
 			(show_name no)
@@ -69065,7 +69492,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 630.555 437.515 0)
 			(hide yes)
 			(show_name no)
@@ -69125,7 +69552,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 480.06 360.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69136,7 +69563,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 480.06 374.015 0)
 			(hide yes)
 			(show_name no)
@@ -69193,7 +69620,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 478.79 366.395 0)
 			(hide yes)
 			(show_name no)
@@ -69253,7 +69680,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 615.95 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69264,7 +69691,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 615.95 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -69321,7 +69748,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 614.68 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -69497,7 +69924,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 481.33 254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69508,7 +69935,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 481.33 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -69565,7 +69992,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 480.06 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -69691,7 +70118,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c882459b-cdac-4f60-8c7f-c90af9b0e3a1")
@@ -69770,7 +70197,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "ca93b172-9903-4b77-8580-d23e92ad3c09")
 		(property "Reference" "TP9"
@@ -70138,7 +70565,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "cdb45c8f-c82b-4a50-ab19-4b7ffd6f5270")
@@ -70478,7 +70905,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 614.68 254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70489,7 +70916,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 614.68 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -70546,7 +70973,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 613.41 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -70606,7 +71033,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 479.425 431.165 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70617,7 +71044,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 479.425 445.135 0)
 			(hide yes)
 			(show_name no)
@@ -70674,7 +71101,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 478.155 437.515 0)
 			(hide yes)
 			(show_name no)
@@ -70734,7 +71161,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 574.675 431.165 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70745,7 +71172,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 574.675 445.135 0)
 			(hide yes)
 			(show_name no)
@@ -70802,7 +71229,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 573.405 437.515 0)
 			(hide yes)
 			(show_name no)
@@ -70862,7 +71289,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 558.165 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70873,7 +71300,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 558.165 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -70930,7 +71357,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 556.895 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -70976,7 +71403,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "d2d098f9-4b3d-4429-b835-beb46e025220")
@@ -71069,7 +71496,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 480.695 289.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71080,7 +71507,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 480.695 303.53 0)
 			(hide yes)
 			(show_name no)
@@ -71137,7 +71564,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 479.425 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -71183,7 +71610,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "d3a2add8-aa30-4901-8cf5-ee2c1d1ed4a0")
 		(property "Reference" "TP7"
@@ -71398,7 +71825,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "d5e5acce-5f78-4029-b3a1-d94f460448f0")
@@ -71605,7 +72032,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 499.745 324.485 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71616,7 +72043,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 499.745 338.455 0)
 			(hide yes)
 			(show_name no)
@@ -71673,7 +72100,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 498.475 330.835 0)
 			(hide yes)
 			(show_name no)
@@ -71733,7 +72160,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 539.75 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71744,7 +72171,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 539.75 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -71801,7 +72228,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 538.48 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -71861,7 +72288,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 612.775 431.165 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71872,7 +72299,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 612.775 445.135 0)
 			(hide yes)
 			(show_name no)
@@ -71929,7 +72356,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 611.505 437.515 0)
 			(hide yes)
 			(show_name no)
@@ -72103,7 +72530,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 556.26 395.605 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72114,7 +72541,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 556.26 409.575 0)
 			(hide yes)
 			(show_name no)
@@ -72171,7 +72598,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 554.99 401.955 0)
 			(hide yes)
 			(show_name no)
@@ -72231,7 +72658,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 481.965 148.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72242,7 +72669,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 481.965 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -72299,7 +72726,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 480.695 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -72359,7 +72786,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 555.625 431.165 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72370,7 +72797,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 555.625 445.135 0)
 			(hide yes)
 			(show_name no)
@@ -72427,7 +72854,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 554.355 437.515 0)
 			(hide yes)
 			(show_name no)
@@ -72487,7 +72914,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 482.6 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72498,7 +72925,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 482.6 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -72555,7 +72982,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 481.33 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -72970,7 +73397,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "df5b2baf-c730-4ab7-8b24-13e08b2594ab")
 		(property "Reference" "TP6"
@@ -73505,7 +73932,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 518.16 395.605 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73516,7 +73943,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 518.16 409.575 0)
 			(hide yes)
 			(show_name no)
@@ -73573,7 +74000,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 516.89 401.955 0)
 			(hide yes)
 			(show_name no)
@@ -73786,7 +74213,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 614.68 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73797,7 +74224,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 614.68 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -73854,7 +74281,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 613.41 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -73914,7 +74341,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 520.065 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73925,7 +74352,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 520.065 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -73982,7 +74409,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 518.795 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -74028,7 +74455,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "e6d479d6-338d-4e74-9c24-fbee02117b53")
 		(property "Reference" "TP10"
@@ -74272,7 +74699,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 613.41 360.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74283,7 +74710,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 613.41 374.015 0)
 			(hide yes)
 			(show_name no)
@@ -74340,7 +74767,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 612.14 366.395 0)
 			(hide yes)
 			(show_name no)
@@ -74400,7 +74827,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 518.16 360.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74411,7 +74838,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 518.16 374.015 0)
 			(hide yes)
 			(show_name no)
@@ -74468,7 +74895,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 516.89 366.395 0)
 			(hide yes)
 			(show_name no)
@@ -74663,7 +75090,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 615.315 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74674,7 +75101,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 615.315 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -74731,7 +75158,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 614.045 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -74775,10 +75202,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
+		(in_pos_files no)
+		(dnp no)
 		(uuid "ee1f2e9b-c2ab-4d42-a903-b62df23cfbcb")
 		(property "Reference" "J13"
 			(at 821.182 119.5832 0)
@@ -74791,8 +75218,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5V I2C"
+		(property "Value" "PH2.54-01-04PZD"
 			(at 821.182 121.8946 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -74825,6 +75253,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 819.15 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "5V I2C"
+			(at 821.182 121.8946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C7501582"
 			(at 819.15 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -75094,7 +75544,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 596.265 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75105,7 +75555,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 596.265 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -75162,7 +75612,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 594.995 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -75443,8 +75893,8 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
+		(in_pos_files no)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f6e4388d-75a9-433b-8323-db2ada41e47d")
 		(property "Reference" "JP3"
@@ -75537,7 +75987,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 594.995 289.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75548,7 +75998,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 594.995 303.53 0)
 			(hide yes)
 			(show_name no)
@@ -75605,7 +76055,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 593.725 295.91 0)
 			(hide yes)
 			(show_name no)
@@ -75877,7 +76327,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 538.48 218.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75888,7 +76338,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 538.48 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -75945,7 +76395,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 537.21 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -76354,7 +76804,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "WS2812B-2020-V6"
 			(at 595.63 254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76365,7 +76815,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "OH_Footprints:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "OH_Footprints:SMD2020-4P"
 			(at 595.63 267.97 0)
 			(hide yes)
 			(show_name no)
@@ -76422,7 +76872,7 @@
 				)
 			)
 		)
-		(property "PN" "WS2812B-2020"
+		(property "PN" "WS2812B-2020-V6"
 			(at 594.36 260.35 0)
 			(hide yes)
 			(show_name no)
