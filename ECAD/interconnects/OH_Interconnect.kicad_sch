@@ -6,8 +6,8 @@
 	(paper "D")
 	(title_block
 		(title "INTERCONNECT,")
-		(date "2026-09-19")
-		(rev "B")
+		(date "2026-12-25")
+		(rev "C")
 		(company "OPENHORNET.COM")
 		(comment 1 "OH-INTERCONNECT")
 		(comment 2 "OPENHORNET SYSTEM")
@@ -10150,6 +10150,97 @@
 			(type default)
 		)
 		(uuid "fcfe5b70-3249-4d65-bb9b-a90014f01c41")
+	)
+	(table
+		(column_count 4)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 4.445 72.39 13.97 14.605)
+		(row_heights 26.035)
+		(uuid "23fe0365-e18a-4c99-8237-2fcaef117bca")
+		(cells
+			(table_cell "C"
+				(exclude_from_sim no)
+				(at 746.125 66.675 0)
+				(size 4.445 26.035)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+				(uuid "394d149d-50c1-4217-835e-106722f2a593")
+			)
+			(table_cell "LIP: UPDATED STANDBY CONTROLLER SYMBOL PINOUT (#1300)\nLIP: UPDATED STANDBY GAUGES SYMBOL PINOUT (#1300)\nLIP: UPDATED CABIN PRESSURE GAUGE SYMBOL PINOUT (#1300)\nFIXED 2A5A1W2P4 FROM M20-1060400 TO M20-1070300\nFIXED 2A5A1W2P5 FROM M20-1060200 TO M20-1070300\nREMOVED 2A5A1W2P6 CABIN PRESSURE M20-1060200\nFIXED 2A7A1W1 AIRSPEED FROM M20-1070500 TO M20-1070600\nFIXED 2A7A1W2 ALTIMETER FROM M20-1070700 TO M20-1071000\nFIXED 2A7A1W3 VVI FROM M20-1070500 TO M20-1070600\nFIXED 2A7A1W1 AIRSPEED PIN MAPPING\nFIXED 2A7A1W2 ALTIMETER PIN MAPPING\nFIXED 2A7A1W3 VVI PIN MAPPING"
+				(exclude_from_sim no)
+				(at 750.57 66.675 0)
+				(size 72.39 26.035)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "c756e934-0711-4eda-8bf7-ad2ac8689487")
+			)
+			(table_cell "12/25/2026"
+				(exclude_from_sim no)
+				(at 822.96 66.675 0)
+				(size 13.97 26.035)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify top)
+				)
+				(uuid "555665e9-8fee-487a-a5df-833da7455522")
+			)
+			(table_cell "A. APELL"
+				(exclude_from_sim no)
+				(at 836.93 66.675 0)
+				(size 14.605 26.035)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify top)
+				)
+				(uuid "fad65fa0-f0a0-4d9e-9fc2-6f889d1f1b7a")
+			)
+		)
 	)
 	(table
 		(column_count 4)
