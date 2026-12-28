@@ -269,7 +269,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "2.0.0"
+      "sch_revision": "${REV_MAJOR}.${REV_MINOR}.${REV_PATCH}"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -834,7 +834,12 @@
       "CONTROLLER_Standby Instrument"
     ]
   ],
-  "text_variables": {},
+  "text_variables": {
+    "REV_DATE": "2026-12-27",
+    "REV_MAJOR": "2",
+    "REV_MINOR": "0",
+    "REV_PATCH": "0"
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0
