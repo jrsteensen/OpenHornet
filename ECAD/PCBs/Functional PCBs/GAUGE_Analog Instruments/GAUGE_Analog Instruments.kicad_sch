@@ -6,8 +6,8 @@
 	(paper "A")
 	(title_block
 		(title "GAUGE ANALOG INSTRUMENTS")
-		(date "2026-11-21")
-		(rev "3")
+		(date "${REV_DATE}")
+		(rev "${REV_MAJOR}.${REV_MINOR}.${REV_PATCH}")
 		(company "OPENHORNET.COM")
 	)
 	(lib_symbols
@@ -5702,22 +5702,22 @@
 			)
 		)
 		(pin "4"
-			(uuid "efe87043-304f-43d8-b088-8863c14841d2")
+			(uuid "efe87043-304f-43d8-b088-8863c14841d3")
 		)
 		(pin "6"
-			(uuid "e44008cc-52e9-4a12-a187-e60d1692cc5e")
+			(uuid "e44008cc-52e9-4a12-a187-e60d1692cc5f")
 		)
 		(pin "2"
-			(uuid "464679b9-b0c0-4d20-a4cc-05ba62963447")
+			(uuid "464679b9-b0c0-4d20-a4cc-05ba62963448")
 		)
 		(pin "5"
-			(uuid "7b214707-310a-4f43-8aa4-dcb9d69fd6d2")
+			(uuid "7b214707-310a-4f43-8aa4-dcb9d69fd6d3")
 		)
 		(pin "3"
-			(uuid "18020aa6-d633-40fe-9145-814d4cdaf1db")
+			(uuid "18020aa6-d633-40fe-9145-814d4cdaf1dc")
 		)
 		(pin "1"
-			(uuid "540f6ba7-606e-458f-8ce7-f568aa990e69")
+			(uuid "540f6ba7-606e-458f-8ce7-f568aa990e6a")
 		)
 		(instances
 			(project "GAUGE_Analog Instruments"
