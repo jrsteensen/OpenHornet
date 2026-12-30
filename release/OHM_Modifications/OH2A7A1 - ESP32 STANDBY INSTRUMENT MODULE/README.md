@@ -42,7 +42,10 @@ This figure shows the final state of what you should have at the end.
 ![Main assembly bottom view](figs/main_assembly_2.png)
 
 ## Before assembling
-- Program your ESP32 screens. It is much easier to test them before you start assembling anything.
+- Program your ESP32 screens and the ALE. It is much easier to test them before you start assembling anything.
+  - Waveshare ESP32-S3-LCD-1.85: See [Ash's repository ESP32 STANDBY INSTRUMENT MODULE](https://github.com/ashchan/hornet-esp32-gauges).
+  - Waveshare ESP32-S3-LCD-2.8C: see [Shef F18-RWR](https://github.com/shef-code/F18-RWR).
+  - ALE: See section "Input only ALE software".
 - Add 4 additionals 6-32 inserts at the location highlighted in red. These are the same holes that have inserts on the other side (figure 1). 
 
 ## Step by step assembly
@@ -85,8 +88,11 @@ Power the 2.8" screen (SARI/RWR):
 
 Plug your ALE to the ABSIS bus and voilà.
 
-## Input wiring
-The input are for the physical hardware (encoders, potentiometer, switch). The gauges will be updated by the HUB. You technically could use the HUB to manage the inputs as well, but as we do need the ALE for power, there is no point to change that. There is no modification in how you should wire the encoders and buttons. Refer to the OpenHornet guidelines.
+## Inputs wiring
+The input are for the physical hardware only (encoders, potentiometer, switch). The gauges will be updated by the HUB. You technically could use the HUB to manage the inputs as well, but as we do need the ALE for power, there is no point to change that. There is no modification in how you should wire the encoders and buttons. Refer to the OpenHornet guidelines.
+
+## Input only ALE software
+The input-only sketch is available in `Sketch/2A7A1-STANDBY_ESP32_INSTR_MODULE.ino`. This is a modified version of the `2A7A1-STANDBY_INSTR_MODULE.ino` from the main software repository where everything gauge related have been removed. Must be installed on the ALE as specified by the OpenHornet software guidelines.
 
 ## Summary
 At the end you should have:
