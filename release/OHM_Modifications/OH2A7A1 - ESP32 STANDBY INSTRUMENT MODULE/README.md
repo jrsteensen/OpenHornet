@@ -20,7 +20,7 @@ The following development board is needed for the HUB:
 Note that all ESP32-S3 driven screens and the HUB could be replaced by any other ESP32-S3 powered hardware of similar specs. However, each constructor have their own board wiring and component footprint, which makes this kind of mod impossible to maintain on more than one specific set of hardware. We thus decided to develop this mod around Waveshare products and everything, software or mechanical mods, available for this mod is based on that. We strongly discourage builders to divers from these specs. Should they decide to, no support shall be provided.
 
 # How to build this mod
-To build and have a working mod, you need two parts: the mechanical modification that you will find in that folder and the associated softwares for all ESP32-S3 boards that you will be able to get from [Ash's repository ESP32 STANDBY INSTRUMENT MODULE](https://github.com/ashchan/hornet-esp32-gauges) and [Shef F18-RWR](https://github.com/shef-code/F18-RWR) repositories. In this folder, we only mention how to build and wire the components. For how to deal with the software, please check the software repositories.
+To build and have a working mod, you need two parts: the mechanical modification that you will find in that folder and the associated softwares for all ESP32-S3 boards that you will be able to get from [Ash's repository ESP32 STANDBY INSTRUMENT MODULE](https://github.com/ashchan/hornet-esp32-gauges) and [Shef F18-RWR](https://github.com/shef-code/F18-RWR) repositories. In this folder, we only mention how to build and wire the components. For how to deal with the software, please check the software repositories. You must program your screens before powering them via UART. **Do not power via UART and USB connected at the same time.**
 
 The modifications puroposes are as following:
 - Update the bezels for the gauge to allow for the screens (OH2A7A1-101, OH2A7A1-201 and OH2A7A1-301) to fit. Exists in two versions:
@@ -72,6 +72,7 @@ Power the 1.85" screen:
 - Bring all 3.3V red cables into one side of one wago. You will need to use extension cables for that. Use either pre-crimped jumpers or made your own.
 - Bring all GND black cables into one side of the other wago. You will need to use extension cables for that. Use either pre-crimped jumpers or made your own.
 - Plug the other side of each wago to the corresponding 3.3V and GND on the ALE. You will need to use extension cables for that.
+- **Do not power by USB and UART at the same time**.
 
 Figure 5 shows an example of how it is wired (slightly older version of MODB but wiring does not change). The ESP32 screen cables start, connexion to the jumper and arrival into the Wago highlighted in green. The cables from the ALE is highlighted in orange.
 
@@ -80,6 +81,7 @@ Figure 5 shows an example of how it is wired (slightly older version of MODB but
 Power the 2.8" screen (SARI/RWR):
 - Plug the 5V red cable directly to the ALE+. You will need to use extension cables for that.
 - Bring the GND black cable into the wago. You will need to use extension cables for that.
+- **Do not power by USB and UART at the same time**.
 
 Plug your ALE to the ABSIS bus and voilà.
 
