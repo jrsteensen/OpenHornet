@@ -1,0 +1,551 @@
+{
+  "version": 1,
+  "generations": [
+    {
+      "generation_id": "54ae31a3442fcee07eab0f808e461967b799d1043498a67bd8c48fda86c920bd",
+      "database": "JLCPCB/project.db",
+      "source_digests": [
+        "0d7e8d57e42101e9c0ddd1876aecb6186d16a4df8e059bebf995aa65ee04bf75"
+      ],
+      "observations": [
+        {
+          "board_name": "GAUGE_Analog Instruments.kicad_pcb",
+          "rows": [
+            {
+              "reference": "D2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-000061391f5c"
+              ],
+              "identity": [
+                "D2",
+                "1938",
+                "LED_D5.0mm-4_RGB",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798459524360194800
+            },
+            {
+              "reference": "D1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-000061391f46"
+              ],
+              "identity": [
+                "D1",
+                "1938",
+                "LED_D5.0mm-4_RGB",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798459524360194800
+            },
+            {
+              "reference": "M1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-000061391fc3"
+              ],
+              "identity": [
+                "M1",
+                "VID29-02",
+                "VID29-02",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798459524360194800
+            },
+            {
+              "reference": "H3",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-000061391f74"
+              ],
+              "identity": [
+                "H3",
+                "MountingHole",
+                "MountingHole_2.5mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798459524360194800
+            },
+            {
+              "reference": "H2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-0000613920cd"
+              ],
+              "identity": [
+                "H2",
+                "MountingHole",
+                "MountingHole_2.5mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798459524360194800
+            },
+            {
+              "reference": "H1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-000061392067"
+              ],
+              "identity": [
+                "H1",
+                "MountingHole",
+                "MountingHole_2.5mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798459524360194800
+            },
+            {
+              "reference": "R1",
+              "legacy_value": "C25804",
+              "native_value": "C25804",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "65b7f6d0-663b-4017-a948-36da1a1fcaaa"
+              ],
+              "identity": [
+                "R1",
+                "10K",
+                "R_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798459524360194800
+            },
+            {
+              "reference": "C2",
+              "legacy_value": "C96446",
+              "native_value": "C96446",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "687def38-c440-4e8f-9d9f-77ad274fb633"
+              ],
+              "identity": [
+                "C2",
+                "10uF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798459524360194800
+            },
+            {
+              "reference": "U1",
+              "legacy_value": "C701803",
+              "native_value": "C701803",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "abc9449c-dce8-4666-8cce-10db49072079"
+              ],
+              "identity": [
+                "U1",
+                "DRV8847PWR",
+                "TSSOP-16_4.4x5mm_P0.65mm",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798459524360194800
+            },
+            {
+              "reference": "C1",
+              "legacy_value": "C14663",
+              "native_value": "C14663",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "b05a60b8-d02a-4ba2-9cff-c4b082596da6"
+              ],
+              "identity": [
+                "C1",
+                "0.1uF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798459524360194800
+            },
+            {
+              "reference": "LOGO",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "d8994e9d-0388-4a84-83a7-30b654ec6b36"
+              ],
+              "identity": [
+                "LOGO",
+                "LOGO",
+                "LOGO_OH_NoText_Small",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798459524360194800
+            },
+            {
+              "reference": "J2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "d79452c5-1752-4ebe-8c00-d086f95c1653"
+              ],
+              "identity": [
+                "J2",
+                "Conn_02x03_Odd_Even",
+                "PinHeader_2x03_P2.54mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798459524360194800
+            },
+            {
+              "reference": "J1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "cec4396c-471e-4535-b31d-2b24b4aa6e0e"
+              ],
+              "identity": [
+                "J1",
+                "Conn_02x03_Odd_Even",
+                "PinHeader_2x03_P2.54mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798459524360194800
+            },
+            {
+              "reference": "J3",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "76e98cc8-aefc-4863-a9a8-5362f7251312"
+              ],
+              "identity": [
+                "J3",
+                "ZERO",
+                "PinHeader_1x03_P2.54mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798459524360194800
+            }
+          ]
+        },
+        {
+          "board_name": "GAUGE_Analog Instruments.kicad_pcb",
+          "rows": [
+            {
+              "reference": "D2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-000061391f5c"
+              ],
+              "identity": [
+                "D2",
+                "1938",
+                "LED_D5.0mm-4_RGB",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "D1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-000061391f46"
+              ],
+              "identity": [
+                "D1",
+                "1938",
+                "LED_D5.0mm-4_RGB",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "M1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-000061391fc3"
+              ],
+              "identity": [
+                "M1",
+                "VID29-02",
+                "VID29-02",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "H3",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-000061391f74"
+              ],
+              "identity": [
+                "H3",
+                "MountingHole",
+                "MountingHole_2.5mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "H2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-0000613920cd"
+              ],
+              "identity": [
+                "H2",
+                "MountingHole",
+                "MountingHole_2.5mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "H1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-000061392067"
+              ],
+              "identity": [
+                "H1",
+                "MountingHole",
+                "MountingHole_2.5mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "R1",
+              "legacy_value": "C25804",
+              "native_value": "C25804",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "65b7f6d0-663b-4017-a948-36da1a1fcaaa"
+              ],
+              "identity": [
+                "R1",
+                "10K",
+                "R_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "C2",
+              "legacy_value": "C96446",
+              "native_value": "C96446",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "687def38-c440-4e8f-9d9f-77ad274fb633"
+              ],
+              "identity": [
+                "C2",
+                "10uF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "U1",
+              "legacy_value": "C701803",
+              "native_value": "C701803",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "abc9449c-dce8-4666-8cce-10db49072079"
+              ],
+              "identity": [
+                "U1",
+                "DRV8847PWR",
+                "TSSOP-16_4.4x5mm_P0.65mm",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "C1",
+              "legacy_value": "C14663",
+              "native_value": "C14663",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "b05a60b8-d02a-4ba2-9cff-c4b082596da6"
+              ],
+              "identity": [
+                "C1",
+                "0.1uF",
+                "C_0603_1608Metric",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "LOGO",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "d8994e9d-0388-4a84-83a7-30b654ec6b36"
+              ],
+              "identity": [
+                "LOGO",
+                "LOGO",
+                "LOGO_OH_NoText_Small",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "J2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "d79452c5-1752-4ebe-8c00-d086f95c1653"
+              ],
+              "identity": [
+                "J2",
+                "Conn_02x03_Odd_Even",
+                "PinHeader_2x03_P2.54mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "J1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "cec4396c-471e-4535-b31d-2b24b4aa6e0e"
+              ],
+              "identity": [
+                "J1",
+                "Conn_02x03_Odd_Even",
+                "PinHeader_2x03_P2.54mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "J3",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "76e98cc8-aefc-4863-a9a8-5362f7251312"
+              ],
+              "identity": [
+                "J3",
+                "ZERO",
+                "PinHeader_1x03_P2.54mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            }
+          ]
+        }
+      ],
+      "override_messages": [],
+      "known_override_messages": [],
+      "retention_notices": {
+        "GAUGE_Analog Instruments.kicad_pcb": {
+          "current_messages": [],
+          "known_messages": []
+        }
+      },
+      "retired": true
+    }
+  ]
+}
