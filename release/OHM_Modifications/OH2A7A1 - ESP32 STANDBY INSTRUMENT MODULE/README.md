@@ -9,6 +9,8 @@ Derived from: v0.4.0
 # Introduction
 This mod replaces the specs gauges that are using a complex assemblage of stepper motors and precise needles with more economical (and way less cool) ESP32 driven screens. This is especially useful if you do not have access to the imperial components needed to build this part. It is organized around several ESP32-S3 driven screens that send data to an ESP32-S3 HUB, which itself is connected to the pit via USB and sending data to DCS-Bios via the COM port associated. The RWR uses ViewPort to capture and stream it to the ESP32 with ffmpeg, as DCS does simply not provide the information needed to rebuild it. The power is provided by the UART port of the screen boards, so no USB plug are required on the screens. The inputs (buttons/encoders) are managed by a regular ALE that has been reprogrammed to only contains the input management.
 
+In order to build the ESP32 Standby Instrument module you need two parts: the mechanical modification that you will find in that folder and the associated softwares for all ESP32-S3 screens that you will be able to get from [Ash's repository ESP32 STANDBY INSTRUMENT MODULE](https://github.com/ashchan/hornet-esp32-gauges) and [Shef F18-RWR](https://github.com/shef-code/F18-RWR) repositories. In this folder, we only mention how to build and wire the components. For how to deal with the software, please check the software repositories. Note that the method to get the RWR working on a ESP32 screen breaks DCS integrity checks, which may cause issue on some multiplayer servers. Check the software repository for the details and what you need to do to make it work after each DCS update.
+
 The following screens from Waveshare are needed:
 - [Waveshare ESP32-S3-LCD-1.85](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.85)
 - [Waveshare ESP32-S3-LCD-1.28](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.28)
@@ -20,8 +22,6 @@ The following development board is needed for the HUB:
 Note that all ESP32-S3 driven screens and the HUB could be replaced by any other ESP32-S3 powered hardware of similar specs. However, each constructor have their own board wiring and component footprint, which makes this kind of mod impossible to maintain on more than one specific set of hardware. We thus decided to develop this mod around Waveshare products and everything, software or mechanical mods, available for this mod is based on that. We strongly discourage builders to divers from these specs. Should they decide to, no support shall be provided.
 
 # How to build this mod
-To build and have a working mod, you need two parts: the mechanical modification that you will find in that folder and the associated softwares for all ESP32-S3 boards that you will be able to get from [Ash's repository ESP32 STANDBY INSTRUMENT MODULE](https://github.com/ashchan/hornet-esp32-gauges) and [Shef F18-RWR](https://github.com/shef-code/F18-RWR) repositories. In this folder, we only mention how to build and wire the components. For how to deal with the software, please check the software repositories. You must program your screens before powering them via UART. **Do not power via UART and USB connected at the same time.**
-
 The modifications puroposes are as following:
 - Update the bezels for the gauge to allow for the screens (OH2A7A1-101, OH2A7A1-201 and OH2A7A1-301) to fit. Exists in two versions:
     - In the root folder, the bezel parts allow for a clean insertion of each screen
@@ -33,6 +33,8 @@ The modifications puroposes are as following:
 - A bunch of additional #6-32 heat inserts
 
 For this build, you only need OH2A7A1-10A from the original assembly. Everything else is replaced by the modded parts or not used.
+
+You must program your screens before powering them via UART. **Do not power via UART and USB connected at the same time.**
 
 # Standby Instrument Module Assembly
 ## Assembly overview
