@@ -7392,6 +7392,17 @@
 					)
 				)
 				(rectangle
+					(start -11.43 25.4)
+					(end -8.89 13.97)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
 					(start -8.89 25.4)
 					(end -6.35 13.97)
 					(stroke
@@ -8020,6 +8031,26 @@
 						)
 					)
 					(number "USB"
+						(effects
+							(font
+								(size 0.7874 0.7874)
+							)
+						)
+					)
+				)
+			)
+			(symbol "ABSIS_BackLightControl-ABSIS_2.0_1_0"
+				(pin unspecified line
+					(at -10.16 27.94 270)
+					(length 2.54)
+					(name "BUS_IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "J22"
 						(effects
 							(font
 								(size 0.7874 0.7874)
@@ -27565,6 +27596,10 @@
 	(no_connect
 		(at 655.32 101.6)
 		(uuid "bf50e353-2ca4-448f-8b05-417fd035e0f6")
+	)
+	(no_connect
+		(at 627.38 76.2)
+		(uuid "c0a263cb-3fa2-49fb-9d27-899976d26a0e")
 	)
 	(no_connect
 		(at 300.99 309.88)
@@ -72119,6 +72154,9 @@
 		)
 		(pin "USB"
 			(uuid "f84896d3-4887-42d2-9898-27f9335f485b")
+		)
+		(pin "J22"
+			(uuid "fa7d1056-6adb-4042-aa19-e3c17dcde805")
 		)
 		(instances
 			(project "OH_Interconnect"
