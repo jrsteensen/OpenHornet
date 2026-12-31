@@ -12,9 +12,8 @@ This mod replaces the specs gauges that are using a complex assemblage of steppe
 In order to build the ESP32 Standby Instrument module you need two parts: the mechanical modification that you will find in that folder and the associated softwares for all ESP32-S3 screens that you will be able to get from [Ash's repository ESP32 STANDBY INSTRUMENT MODULE](https://github.com/ashchan/hornet-esp32-gauges) and [Shef F18-RWR](https://github.com/shef-code/F18-RWR) repositories. In this folder, we only mention how to build and wire the components. For how to deal with the software, please check the software repositories. Note that the method to get the RWR working on a ESP32 screen breaks DCS integrity checks, which may cause issue on some multiplayer servers. Check the software repository for the details and what you need to do to make it work after each DCS update.
 
 The following screens from Waveshare are needed:
-- [Waveshare ESP32-S3-LCD-1.85](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.85)
-- [Waveshare ESP32-S3-LCD-1.28](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.28)
-- [Waveshare ESP32-S3-LCD-2.8C](https://docs.waveshare.com/ESP32-S3-LCD-2.8C)
+- [Waveshare ESP32-S3-LCD-1.85](https://www.waveshare.com/wiki/ESP32-S3-LCD-1.85) x3
+- [Waveshare ESP32-S3-LCD-2.8C](https://docs.waveshare.com/ESP32-S3-LCD-2.8C) x2
 
 The following development board is needed for the HUB: 
 - [Waveshare ESP32-S3 Zero board](https://www.waveshare.com/esp32-s3-zero.htm)
