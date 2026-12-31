@@ -20,6 +20,9 @@ The following development board is needed for the HUB:
 
 Note that all ESP32-S3 driven screens and the HUB could be replaced by any other ESP32-S3 powered hardware of similar specs. However, each constructor have their own board wiring and component footprint, which makes this kind of mod impossible to maintain on more than one specific set of hardware. We thus decided to develop this mod around Waveshare products and everything, software or mechanical mods, available for this mod is based on that. We strongly discourage builders to divers from these specs. Should they decide to, no support shall be provided.
 
+# Disclaimer
+This is a community-supported mod and not officially supported by OpenHornet.
+
 # How to build this mod
 The modifications puroposes are as following:
 - Update the bezels for the gauge to allow for the screens (OH2A7A1-101, OH2A7A1-201 and OH2A7A1-301) to fit. Exists in two versions:
