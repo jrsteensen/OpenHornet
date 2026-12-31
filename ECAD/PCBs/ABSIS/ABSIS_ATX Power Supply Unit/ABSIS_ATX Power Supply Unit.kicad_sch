@@ -6,8 +6,8 @@
 	(paper "A")
 	(title_block
 		(title "ABSIS ATX Power Supply Unit")
-		(date "2026-10-27")
-		(rev "7")
+		(date "${REV_DATE}")
+		(rev "${REV_MAJOR}.${REV_MINOR}.${REV_PATCH}")
 		(company "www.openhornet.com")
 		(comment 1 "License:  CC BY-NC-SA")
 	)
@@ -4131,7 +4131,7 @@
 		)
 		(uuid "0563ea82-62fc-4384-a43f-9f18c3444ca4")
 	)
-	(text "1) THIS IS TO BE MANUFACTURED AS A 4-LAYER PCB\n\n2) EACH LAYER REQUIRES A 2oz COPPER POUR\n\n3) THIS PCB ONLY HAS TOP LAYER COMPONENTS\n\n4) MAKE SURE TO READ THE INDIVIDUAL NOTES ASSOCIATED WITH EACH CONNECTOR ON THIS SCHEMATIC\n\n5) DANGER WARNING: THIS PCB IS NOT DIRECTLY COMPATABLE WITH BACKLIGHT CONTROLLERS OLDER THAN VERSION 2.0.0\n	IN ORDER TO USE WITH OLDER PCBS, VERIFY WIRING HARNESS PINOUT TO ENSURE THAT PINOUT ON THIS\n	PCB IS CONFIGURED TO MATCH THE OLD BACKLIGHT CONTROLLER BOARD.\n\n	IF THIS PCB IS USED WITH ANY MEGA BASED BACKLIGHT CONTROLLER PCB AND THE WIRING PINOUT\n	IS NOT ADJUSTED, DIRECT SHORTING OF THE ATX POWER SUPPLY UNIT WILL OCCUR.\n	THIS WILL RESULT IN DAMAGE TO THE SYSTEM INCLUDING BUT NOT LIMITED TO\n	FIRE/ARC-FLASH/SMOKE/PERMANENT DAMAMGE TO ELECTRICAL COMPONENTS.\n\n	VERIFY ALL PCB VERSION NUMBERS AND WIRING BEFORE APPLYING POWER TO THE SYSTEM\n	TO ENSURE DAMAGE DOES NOT OCCUR.\n\n	"
+	(text "1) THIS IS TO BE MANUFACTURED AS A 4-LAYER PCB\n\n2) EACH LAYER REQUIRES A 2oz COPPER POUR\n\n3) THIS PCB ONLY HAS TOP LAYER COMPONENTS\n\n4) MAKE SURE TO READ THE INDIVIDUAL NOTES ASSOCIATED WITH EACH CONNECTOR ON THIS SCHEMATIC\n\n5) DANGER WARNING: THIS PCB IS NOT DIRECTLY COMPATABLE WITH MEGA BASED BACKLIGHT CONTROLLERS\n	IN ORDER TO USE WITH OLDER PCBS, VERIFY WIRING HARNESS PINOUT TO ENSURE THAT PINOUT ON THIS\n	PCB IS CONFIGURED TO MATCH THE OLD BACKLIGHT CONTROLLER BOARD.\n\n	IF THIS PCB IS USED WITH ANY MEGA BASED BACKLIGHT CONTROLLER PCB AND THE WIRING PINOUT\n	IS NOT ADJUSTED, DIRECT SHORTING OF THE ATX POWER SUPPLY UNIT WILL OCCUR.\n	THIS WILL RESULT IN DAMAGE TO THE SYSTEM INCLUDING BUT NOT LIMITED TO\n	FIRE/ARC-FLASH/SMOKE/PERMANENT DAMAMGE TO ELECTRICAL COMPONENTS.\n\n	VERIFY ALL PCB VERSION NUMBERS AND WIRING BEFORE APPLYING POWER TO THE SYSTEM\n	TO ENSURE DAMAGE DOES NOT OCCUR.\n\n	"
 		(exclude_from_sim no)
 		(at 13.716 204.216 0)
 		(effects
@@ -4142,7 +4142,7 @@
 		)
 		(uuid "0c3a342a-e5df-4b2f-ac56-ba5ff51a180a")
 	)
-	(text "Note: J3 connector is to use Molex Mini-Fit Plus; J4 - J24 connectors are to use Molex Mini-Fit Jr"
+	(text "Note: J3 connector is to use Molex Mini-Fit Max; J4 - J24 connectors are to use Molex Mini-Fit Jr"
 		(exclude_from_sim no)
 		(at 117.602 18.288 0)
 		(effects
@@ -7277,7 +7277,7 @@
 				)
 			)
 		)
-		(property "Silkscreen" "MEGA BUS 5"
+		(property "Silkscreen" "ABSIS BUS 6"
 			(at 133.223 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7635,7 +7635,7 @@
 				)
 			)
 		)
-		(property "Silkscreen" "MEGA BUS 2"
+		(property "Silkscreen" "ABSIS BUS 2"
 			(at 97.028 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7993,7 +7993,7 @@
 				)
 			)
 		)
-		(property "Silkscreen" "MEGA BUS 6"
+		(property "Silkscreen" "ABSIS BUS 7"
 			(at 133.223 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8372,7 +8372,7 @@
 				)
 			)
 		)
-		(property "Silkscreen" "MEGA BUS 3"
+		(property "Silkscreen" "ABSIS BUS 3"
 			(at 97.028 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8576,7 +8576,7 @@
 				)
 			)
 		)
-		(property "Silkscreen" "MEGA BUS 7"
+		(property "Silkscreen" "ABSIS BUS 8"
 			(at 133.223 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9187,7 +9187,7 @@
 				)
 			)
 		)
-		(property "Silkscreen" "MEGA BUS 1"
+		(property "Silkscreen" "ABSIS BUS 1"
 			(at 97.663 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9251,7 +9251,7 @@
 				)
 			)
 		)
-		(property "Value" "Molex_Mini-Fit_Plus._2x05"
+		(property "Value" "Molex_Mini-Fit_Max_2x05"
 			(at 98.044 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9261,7 +9261,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OH_Footprints:Molex_Mini-Fit_Jr_5566-10A2_2x05_P4.20mm_Vertical"
+		(property "Footprint" "OH_Footprints:Molex_Mini-Fit_Max_2x05_P4.20mm_Vertical"
 			(at 96.52 52.197 0)
 			(hide yes)
 			(show_name no)
@@ -9293,7 +9293,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17600683"
+		(property "LCSC" "C17626468"
 			(at 97.663 47.625 0)
 			(hide yes)
 			(show_name no)
@@ -9304,7 +9304,7 @@
 				)
 			)
 		)
-		(property "Manufacturer PN" "0460151009"
+		(property "Manufacturer PN" "212520-1010"
 			(at 97.79 45.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10243,7 +10243,7 @@
 				)
 			)
 		)
-		(property "Silkscreen" "MEGA BUS 4"
+		(property "Silkscreen" "ABSIS BUS 5"
 			(at 133.223 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11406,7 +11406,7 @@
 				)
 			)
 		)
-		(property "Silkscreen" "MEGA BUS 8"
+		(property "Silkscreen" "ABSIS BUS 9"
 			(at 132.588 136.525 0)
 			(show_name no)
 			(do_not_autoplace no)

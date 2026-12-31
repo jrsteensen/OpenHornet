@@ -1,0 +1,1698 @@
+{
+  "version": 1,
+  "generations": [
+    {
+      "generation_id": "54ae31a3442fcee07eab0f808e461967b799d1043498a67bd8c48fda86c920bd",
+      "database": "JLCPCB/project.db",
+      "source_digests": [
+        "2dff6e2b7b82d8058c4bd79b25b712a86ae3bdc41e2393002683068cc1db4510"
+      ],
+      "observations": [
+        {
+          "board_name": "ABSIS_ATX Power Supply Unit.kicad_pcb",
+          "rows": [
+            {
+              "reference": "J2",
+              "legacy_value": "C587483",
+              "native_value": "C587483",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa8dc68"
+              ],
+              "identity": [
+                "J2",
+                "Molex_Mini-Fit_Jr._2x12",
+                "Molex_Mini-Fit_Jr_5566-24A2_2x12_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J6",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa8f745"
+              ],
+              "identity": [
+                "J6",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J7",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa97a25"
+              ],
+              "identity": [
+                "J7",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J10",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa97d7c"
+              ],
+              "identity": [
+                "J10",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J8",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa9830f"
+              ],
+              "identity": [
+                "J8",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J5",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa98974"
+              ],
+              "identity": [
+                "J5",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J9",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa98a91"
+              ],
+              "identity": [
+                "J9",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J28",
+              "legacy_value": "C98733",
+              "native_value": "C98733",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-0000617f23d1"
+              ],
+              "identity": [
+                "J28",
+                "AMASS_XT60_M",
+                "AMASS_XT60-M_1x02_P7.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J12",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-0000617d5fd8"
+              ],
+              "identity": [
+                "J12",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J13",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "0ce4a1d8-2a69-40be-9297-b5d56d8cf2f3"
+              ],
+              "identity": [
+                "J13",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J14",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "b8c25535-aa8f-42fc-92e1-05aa9027f8c3"
+              ],
+              "identity": [
+                "J14",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J15",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "99902825-9be7-4189-a2eb-29c0a1035eab"
+              ],
+              "identity": [
+                "J15",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J16",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "98cd46d9-7e5e-4a39-8e88-71017ae2e46f"
+              ],
+              "identity": [
+                "J16",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J17",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "3704549f-2b0d-4341-bb41-c234d7972237"
+              ],
+              "identity": [
+                "J17",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J18",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "f9b9dcdd-8436-4b6e-a582-348220258bc9"
+              ],
+              "identity": [
+                "J18",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J19",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "021456e7-6f1b-4bd9-bf7f-ccfad2d887c1"
+              ],
+              "identity": [
+                "J19",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J21",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "3ec567ad-617d-487d-9007-323c049757b6"
+              ],
+              "identity": [
+                "J21",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J22",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "f42054b6-141b-4939-a6e4-d22081de438f"
+              ],
+              "identity": [
+                "J22",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J23",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "654df3f8-4378-420e-abb3-3f45dbef2859"
+              ],
+              "identity": [
+                "J23",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J24",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "755dfe6c-04d4-45de-9b9a-418c068cf973"
+              ],
+              "identity": [
+                "J24",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J4",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-0000617e4c55"
+              ],
+              "identity": [
+                "J4",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J11",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-0000617ec1d9"
+              ],
+              "identity": [
+                "J11",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J20",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "66707147-05b1-4654-bdd6-36da96220ab8"
+              ],
+              "identity": [
+                "J20",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J29",
+              "legacy_value": "C98733",
+              "native_value": "C98733",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-0000617d34d2"
+              ],
+              "identity": [
+                "J29",
+                "AMASS_XT60_M",
+                "AMASS_XT60-M_1x02_P7.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J30",
+              "legacy_value": "C98734",
+              "native_value": "C98734",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-0000617ec702"
+              ],
+              "identity": [
+                "J30",
+                "AMASS_XT60_F",
+                "AMASS_XT60-F_1x02_P7.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J25",
+              "legacy_value": "C505177",
+              "native_value": "C505177",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-000061a3b538"
+              ],
+              "identity": [
+                "J25",
+                "Mini-Fit Jr. 2x03",
+                "Molex_Mini-Fit_Jr_5566-06A_2x03_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J26",
+              "legacy_value": "C505177",
+              "native_value": "C505177",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-000061a3b57a"
+              ],
+              "identity": [
+                "J26",
+                "Mini-Fit Jr. 2x03",
+                "Molex_Mini-Fit_Jr_5566-06A_2x03_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J3",
+              "legacy_value": "C587474",
+              "native_value": null,
+              "status": "obsolete",
+              "disposition": "obsolete",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300df61"
+              ],
+              "identity": [
+                "J3",
+                "Molex_Mini-fit_Jr._2x05",
+                "Molex_Mini-Fit_Jr_5566-10A2_2x05_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "historical tuple is obsolete for the current board",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "R1",
+              "legacy_value": "C1365790",
+              "native_value": "C1365790",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e11b"
+              ],
+              "identity": [
+                "R1",
+                "150",
+                "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "R4",
+              "legacy_value": "C1364372",
+              "native_value": "C1364372",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e15d"
+              ],
+              "identity": [
+                "R4",
+                "560",
+                "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "R5",
+              "legacy_value": "C1365790",
+              "native_value": "C1365790",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e19f"
+              ],
+              "identity": [
+                "R5",
+                "150",
+                "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "R3",
+              "legacy_value": "C3357490",
+              "native_value": "C3357490",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e1e1"
+              ],
+              "identity": [
+                "R3",
+                "56",
+                "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "R2",
+              "legacy_value": "C1365790",
+              "native_value": "C1365790",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e223"
+              ],
+              "identity": [
+                "R2",
+                "150",
+                "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "D5",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e261"
+              ],
+              "identity": [
+                "D5",
+                "Green",
+                "LED_D3.0mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "D2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e297"
+              ],
+              "identity": [
+                "D2",
+                "Green",
+                "LED_D3.0mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "D1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e2cd"
+              ],
+              "identity": [
+                "D1",
+                "Blue",
+                "LED_D3.0mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "D3",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e303"
+              ],
+              "identity": [
+                "D3",
+                "Green",
+                "LED_D3.0mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "D4",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e339"
+              ],
+              "identity": [
+                "D4",
+                "Green",
+                "LED_D3.0mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "J1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300fca0"
+              ],
+              "identity": [
+                "J1",
+                "PinHeader_1x04",
+                "PinHeader_1x04_P2.54mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "LOGO1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "9d404a99-2820-499e-b964-df027adc1609"
+              ],
+              "identity": [
+                "LOGO1",
+                "LOGO",
+                "LOGO_OH_Text_Small",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "MH2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa933cd"
+              ],
+              "identity": [
+                "MH2",
+                "6x32 / 4mm",
+                "MountingHole_6-32_PHS",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "MH1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa93c5e"
+              ],
+              "identity": [
+                "MH1",
+                "6x32 / 4mm",
+                "MountingHole_6-32_PHS",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "MH3",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa93c87"
+              ],
+              "identity": [
+                "MH3",
+                "6x32 / 4mm",
+                "MountingHole_6-32_PHS",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "MH4",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa98d1a"
+              ],
+              "identity": [
+                "MH4",
+                "6x32 / 4mm",
+                "MountingHole_6-32_PHS",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798702952060966500
+            },
+            {
+              "reference": "LOGO2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "49291230-9316-4f91-b901-30ec08868a56"
+              ],
+              "identity": [
+                "LOGO2",
+                "LOGO",
+                "LOGO_OH_Text_Small",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID",
+              "provenance_order": 1798702952060966500
+            }
+          ]
+        },
+        {
+          "board_name": "ABSIS_ATX Power Supply Unit.kicad_pcb",
+          "rows": [
+            {
+              "reference": "J2",
+              "legacy_value": "C587483",
+              "native_value": "C587483",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa8dc68"
+              ],
+              "identity": [
+                "J2",
+                "Molex_Mini-Fit_Jr._2x12",
+                "Molex_Mini-Fit_Jr_5566-24A2_2x12_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J6",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa8f745"
+              ],
+              "identity": [
+                "J6",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J7",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa97a25"
+              ],
+              "identity": [
+                "J7",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J10",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa97d7c"
+              ],
+              "identity": [
+                "J10",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J8",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa9830f"
+              ],
+              "identity": [
+                "J8",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J5",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa98974"
+              ],
+              "identity": [
+                "J5",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J9",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa98a91"
+              ],
+              "identity": [
+                "J9",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J28",
+              "legacy_value": "C98733",
+              "native_value": "C98733",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-0000617f23d1"
+              ],
+              "identity": [
+                "J28",
+                "AMASS_XT60_M",
+                "AMASS_XT60-M_1x02_P7.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J12",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-0000617d5fd8"
+              ],
+              "identity": [
+                "J12",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J13",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "0ce4a1d8-2a69-40be-9297-b5d56d8cf2f3"
+              ],
+              "identity": [
+                "J13",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J14",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "b8c25535-aa8f-42fc-92e1-05aa9027f8c3"
+              ],
+              "identity": [
+                "J14",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J15",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "99902825-9be7-4189-a2eb-29c0a1035eab"
+              ],
+              "identity": [
+                "J15",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J16",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "98cd46d9-7e5e-4a39-8e88-71017ae2e46f"
+              ],
+              "identity": [
+                "J16",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J17",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "3704549f-2b0d-4341-bb41-c234d7972237"
+              ],
+              "identity": [
+                "J17",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J18",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "f9b9dcdd-8436-4b6e-a582-348220258bc9"
+              ],
+              "identity": [
+                "J18",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J19",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "021456e7-6f1b-4bd9-bf7f-ccfad2d887c1"
+              ],
+              "identity": [
+                "J19",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J21",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "3ec567ad-617d-487d-9007-323c049757b6"
+              ],
+              "identity": [
+                "J21",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J22",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "f42054b6-141b-4939-a6e4-d22081de438f"
+              ],
+              "identity": [
+                "J22",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J23",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "654df3f8-4378-420e-abb3-3f45dbef2859"
+              ],
+              "identity": [
+                "J23",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J24",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "755dfe6c-04d4-45de-9b9a-418c068cf973"
+              ],
+              "identity": [
+                "J24",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J4",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-0000617e4c55"
+              ],
+              "identity": [
+                "J4",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J11",
+              "legacy_value": "C587470",
+              "native_value": "C587470",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-0000617ec1d9"
+              ],
+              "identity": [
+                "J11",
+                "Molex_Mini-Fit_Jr._2x04",
+                "Molex_Mini-Fit_Jr_5566-08A2_2x04_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J20",
+              "legacy_value": "C234186",
+              "native_value": "C234186",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "66707147-05b1-4654-bdd6-36da96220ab8"
+              ],
+              "identity": [
+                "J20",
+                "Molex_Mini-Fit_Jr._1x02",
+                "Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J29",
+              "legacy_value": "C98733",
+              "native_value": "C98733",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-0000617d34d2"
+              ],
+              "identity": [
+                "J29",
+                "AMASS_XT60_M",
+                "AMASS_XT60-M_1x02_P7.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J30",
+              "legacy_value": "C98734",
+              "native_value": "C98734",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-0000617ec702"
+              ],
+              "identity": [
+                "J30",
+                "AMASS_XT60_F",
+                "AMASS_XT60-F_1x02_P7.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J25",
+              "legacy_value": "C505177",
+              "native_value": "C505177",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-000061a3b538"
+              ],
+              "identity": [
+                "J25",
+                "Mini-Fit Jr. 2x03",
+                "Molex_Mini-Fit_Jr_5566-06A_2x03_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J26",
+              "legacy_value": "C505177",
+              "native_value": "C505177",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-000061a3b57a"
+              ],
+              "identity": [
+                "J26",
+                "Mini-Fit Jr. 2x03",
+                "Molex_Mini-Fit_Jr_5566-06A_2x03_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "J3",
+              "legacy_value": "C587474",
+              "native_value": null,
+              "status": "obsolete",
+              "disposition": "obsolete",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300df61"
+              ],
+              "identity": [
+                "J3",
+                "Molex_Mini-fit_Jr._2x05",
+                "Molex_Mini-Fit_Jr_5566-10A2_2x05_P4.20mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "historical tuple is obsolete for the current board"
+            },
+            {
+              "reference": "R1",
+              "legacy_value": "C1365790",
+              "native_value": "C1365790",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e11b"
+              ],
+              "identity": [
+                "R1",
+                "150",
+                "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "R4",
+              "legacy_value": "C1364372",
+              "native_value": "C1364372",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e15d"
+              ],
+              "identity": [
+                "R4",
+                "560",
+                "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "R5",
+              "legacy_value": "C1365790",
+              "native_value": "C1365790",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e19f"
+              ],
+              "identity": [
+                "R5",
+                "150",
+                "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "R3",
+              "legacy_value": "C3357490",
+              "native_value": "C3357490",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e1e1"
+              ],
+              "identity": [
+                "R3",
+                "56",
+                "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "R2",
+              "legacy_value": "C1365790",
+              "native_value": "C1365790",
+              "status": "accounted",
+              "disposition": "already_matches",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e223"
+              ],
+              "identity": [
+                "R2",
+                "150",
+                "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+                false,
+                false
+              ],
+              "reason": "explicit native assignment takes precedence"
+            },
+            {
+              "reference": "D5",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e261"
+              ],
+              "identity": [
+                "D5",
+                "Green",
+                "LED_D3.0mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "D2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e297"
+              ],
+              "identity": [
+                "D2",
+                "Green",
+                "LED_D3.0mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "D1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e2cd"
+              ],
+              "identity": [
+                "D1",
+                "Blue",
+                "LED_D3.0mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "D3",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e303"
+              ],
+              "identity": [
+                "D3",
+                "Green",
+                "LED_D3.0mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "D4",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300e339"
+              ],
+              "identity": [
+                "D4",
+                "Green",
+                "LED_D3.0mm",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "J1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00006300fca0"
+              ],
+              "identity": [
+                "J1",
+                "PinHeader_1x04",
+                "PinHeader_1x04_P2.54mm_Vertical",
+                false,
+                false
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "LOGO1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "9d404a99-2820-499e-b964-df027adc1609"
+              ],
+              "identity": [
+                "LOGO1",
+                "LOGO",
+                "LOGO_OH_Text_Small",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "MH2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa933cd"
+              ],
+              "identity": [
+                "MH2",
+                "6x32 / 4mm",
+                "MountingHole_6-32_PHS",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "MH1",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa93c5e"
+              ],
+              "identity": [
+                "MH1",
+                "6x32 / 4mm",
+                "MountingHole_6-32_PHS",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "MH3",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa93c87"
+              ],
+              "identity": [
+                "MH3",
+                "6x32 / 4mm",
+                "MountingHole_6-32_PHS",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "MH4",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "00000000-0000-0000-0000-00005fa98d1a"
+              ],
+              "identity": [
+                "MH4",
+                "6x32 / 4mm",
+                "MountingHole_6-32_PHS",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            },
+            {
+              "reference": "LOGO2",
+              "legacy_value": "",
+              "native_value": null,
+              "status": "ignored",
+              "disposition": "invalid_legacy",
+              "component_ids": [
+                "49291230-9316-4f91-b901-30ec08868a56"
+              ],
+              "identity": [
+                "LOGO2",
+                "LOGO",
+                "LOGO_OH_Text_Small",
+                true,
+                true
+              ],
+              "reason": "legacy value is not a valid LCSC ID"
+            }
+          ]
+        }
+      ],
+      "override_messages": [],
+      "known_override_messages": [],
+      "retention_notices": {
+        "ABSIS_ATX Power Supply Unit.kicad_pcb": {
+          "current_messages": [],
+          "known_messages": []
+        }
+      },
+      "retired": true
+    }
+  ]
+}
