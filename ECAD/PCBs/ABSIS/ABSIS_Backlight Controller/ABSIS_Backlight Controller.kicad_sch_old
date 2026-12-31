@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "ABSIS Backlight Controller")
-		(date "2026-12-28")
-		(rev "2.0.0")
+		(date "${REV_DATE}")
+		(rev "${REV_MAJOR}.${REV_MINOR}.${REV_PATCH}")
 		(company "www.openhornet.com")
 		(comment 1 "License:  CC BY-NC-SA")
 	)
@@ -9961,9 +9961,9 @@
 		)
 		(uuid "1943bc1f-cc05-45fb-843d-747c132330cd")
 	)
-	(text "1) This is a 4-Layer PCB\n\n2) Each layer requires a 2oz Copper pour.\n\n3) The 12V_Supply and Vin(+12V) symbols under PWR FLAGS depict 2 different\n   nets, but are ultimately tied together.  \n\n4)  Connections are standard 2.54mm pitch Pin Headers.  Pin Sockets\n    can be used in lieu of Pin Headers; dependent on what is\n    attached to the Arduino GIGA-R1.\n\n5)  5x - 1x08 Pin Headers\n    1x - 1x10 Pin Header\n    1x - 2x18 Pin Header\n\n6)  WARNING:  FOR POWER INPUT CONNECTOR J1,\n	The pinout for this board is not compatible with the prior MEGA2560 bsaed\n	controller.  Refer to the pinout diagram on the PCB silkscreen and/or the\n	schematic for correct pinouts.\n\n	Use mating connector: Molex 39-01-2105 with crimp terminals Molex 45750.\n	This connector requires high current compliant connectors\n	due to the total possible current draw of the LEDs.\n\n7)	The LED voltage select is on the back of the board from the Molex connectors.\n\n	WARNING: ONLY SELECT ONE OPTION.  DAMAGE WILL OCCUR IS BOTH ARE SELECTED.\n	Flow a solder jumper over the pad that corresponds to the operating voltage\n	of the LED's you are using.  Some LEDs are multi voltage compliant, however,\n	not all LEDs are both 3.3v and 5v compliant. Refer to the LED datasheet to\n	confirm	which you have before first power-on.\n\n	If this jumper is left unsoldered, the LEDs will power on, but will not receive any\n	data from the controller.\n\n8)	I/O PIN ASSIGNMENTS\n\n	Channel 01 = 4  (Port J-8)\n	Channel 02 = 22 (Port J-12)\n	Channel 03 = 25 (Port J-0)\n	Channel 04 = 27 (Port J-1)\n	Channel 05 = 29 (Port J-2)\n	Channel 06 = 31 (Port J3)\n	Channel 07 = 33 (Port J4)\n	Channel 08 = 35 (Port J5)\n	Channel 09 = 37 (Port J6)\n	Channel 10 = 38 (Port J7)\n\n	Temp Led = 39\n\n	RS485 RX = 0\n	RS485 TX = 1\n\n	Fan 1 PWM = 32 (Port K-4)\n	Fan 2 PWM = 30 (Port K-3)\n\n	Fan 1 Tach = 5\n	Fan 2 Tach = 3\n\n	Temp Sensor = SDA, SCL\n\n9)	The BUS_IN connector only provides support for the RS-485 bus connections\n	The power and ground pins are not connected and do not need to be populated\n	in the connector.\n\n10)	Fan headers J11 and J12 are 12Vdc only.\n	Do not connect a 5Vdc fan; damage will occur."
+	(text "1)	This is a 4-Layer PCB\n\n2)	Each layer requires a 2oz Copper pour.\n\n3)	This board is impedance controlled.  Use JLCPCB Stackup \"JLC041622-3313\"\n\n4)	The 12V_Supply and Vin(+12V) symbols under PWR FLAGS depict 2 different\n	nets, but are ultimately tied together.  \n\n5)  Connections are standard 2.54mm pitch Pin Headers.  Pin Sockets\n    can be used in lieu of Pin Headers; dependent on what is\n    attached to the Arduino GIGA-R1.\n\n6)  5x - 1x08 Pin Headers\n    1x - 1x10 Pin Header\n    1x - 2x18 Pin Header\n\n7)  WARNING:  FOR POWER INPUT CONNECTOR J1,\n	The pinout for this board is not compatible with the prior MEGA2560 bsaed\n	controller.  Refer to the pinout diagram on the PCB silkscreen and/or the\n	schematic for correct pinouts.\n\n8)	The LED voltage select is on the back of the board from the Molex connectors.\n\n	WARNING: ONLY SELECT ONE OPTION.  DAMAGE WILL OCCUR IS BOTH ARE SELECTED.\n	Flow a solder jumper over the pad that corresponds to the operating voltage\n	of the LED's you are using.  Some LEDs are multi voltage compliant, however,\n	not all LEDs are both 3.3v and 5v compliant. Refer to the LED datasheet to\n	confirm	which you have before first power-on.\n\n	If this jumper is left unsoldered, the LEDs will power on, but will not receive any\n	data from the controller.\n\n9)	I/O PIN ASSIGNMENTS\n\n	Channel 01 = 4  (Port J-8)\n	Channel 02 = 22 (Port J-12)\n	Channel 03 = 25 (Port J-0)\n	Channel 04 = 27 (Port J-1)\n	Channel 05 = 29 (Port J-2)\n	Channel 06 = 31 (Port J3)\n	Channel 07 = 33 (Port J4)\n	Channel 08 = 35 (Port J5)\n	Channel 09 = 37 (Port J6)\n	Channel 10 = 38 (Port J7)\n\n	Temp Led = 39\n\n	RS485 RX = 0\n	RS485 TX = 1\n\n	Fan 1 PWM = 32 (Port K-4)\n	Fan 2 PWM = 30 (Port K-3)\n\n	Fan 1 Tach = 5\n	Fan 2 Tach = 3\n\n	Temp Sensor = SDA, SCL\n\n10)	The BUS_IN connector only provides support for the RS-485 bus connections\n	The power and ground pins are not connected and do not need to be populated\n	in the connector.\n\n11)	Fan headers J11 and J12 are 12Vdc only.\n	Do not connect a 5Vdc fan; damage will occur."
 		(exclude_from_sim no)
-		(at 13.97 154.94 0)
+		(at 13.97 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10037,7 +10037,7 @@
 		)
 		(uuid "e37c3f5b-5787-4493-82ef-b030add25860")
 	)
-	(text "NOTICE:  This configuration requires 16ga wire and Molex 45750 crimp terminals to reach maximum design current.\n	the Molex 45750 terminals are rated for 13A absolute max vs the 39-00-0211 which is limited to 9A absolute max.\n\n	If using the 39-00-0211 crimp terminal, the total supported current draw on the +5V_Supply rail derates to 25A absolute maximum.\n"
+	(text ""
 		(exclude_from_sim no)
 		(at 197.866 241.3 0)
 		(effects
@@ -10835,7 +10835,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 262.89) (xy 216.916 262.89)
+			(xy 182.88 251.46) (xy 216.916 251.46)
 		)
 		(stroke
 			(width 0)
@@ -11035,7 +11035,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 280.67) (xy 216.916 280.67)
+			(xy 182.88 269.24) (xy 216.916 269.24)
 		)
 		(stroke
 			(width 0)
@@ -11185,7 +11185,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 278.13) (xy 216.916 278.13)
+			(xy 182.88 266.7) (xy 216.916 266.7)
 		)
 		(stroke
 			(width 0)
@@ -11495,7 +11495,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 267.97) (xy 216.916 267.97)
+			(xy 182.88 256.54) (xy 216.916 256.54)
 		)
 		(stroke
 			(width 0)
@@ -11515,7 +11515,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 275.59) (xy 216.916 275.59)
+			(xy 182.88 264.16) (xy 216.916 264.16)
 		)
 		(stroke
 			(width 0)
@@ -11575,7 +11575,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 273.05) (xy 216.916 273.05)
+			(xy 182.88 261.62) (xy 216.916 261.62)
 		)
 		(stroke
 			(width 0)
@@ -11905,7 +11905,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 265.43) (xy 216.916 265.43)
+			(xy 182.88 254) (xy 216.916 254)
 		)
 		(stroke
 			(width 0)
@@ -12305,7 +12305,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 257.81) (xy 216.916 257.81)
+			(xy 182.88 246.38) (xy 216.916 246.38)
 		)
 		(stroke
 			(width 0)
@@ -12695,7 +12695,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 270.51) (xy 216.916 270.51)
+			(xy 182.88 259.08) (xy 216.916 259.08)
 		)
 		(stroke
 			(width 0)
@@ -12735,7 +12735,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 260.35) (xy 216.916 260.35)
+			(xy 182.88 248.92) (xy 216.916 248.92)
 		)
 		(stroke
 			(width 0)
@@ -13134,7 +13134,7 @@
 		(uuid "0e765b4d-2145-44ec-806f-e915ecb3a3b9")
 	)
 	(label "GND"
-		(at 222.758 281.686 0)
+		(at 222.758 270.256 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13174,7 +13174,7 @@
 		(uuid "13c7336c-29b7-412f-9bb5-28835d1c4e24")
 	)
 	(label "GND"
-		(at 177.038 279.146 180)
+		(at 177.038 267.716 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13224,7 +13224,7 @@
 		(uuid "1860440f-dcba-4299-a3c6-ca1f8f989290")
 	)
 	(label "GND"
-		(at 222.758 274.066 0)
+		(at 222.758 262.636 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13294,7 +13294,7 @@
 		(uuid "221853a9-295c-44e1-8506-9c9329a9b8b7")
 	)
 	(label "GND"
-		(at 177.038 281.686 180)
+		(at 177.038 270.256 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13304,7 +13304,7 @@
 		(uuid "237f11ea-bddc-4c6d-9a77-ca2f500d528b")
 	)
 	(label "+5V SUPPLY"
-		(at 222.758 266.446 0)
+		(at 222.758 255.016 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13344,7 +13344,7 @@
 		(uuid "2c2bd9a1-4898-41a3-8804-33ead625166f")
 	)
 	(label "+5V SUPPLY"
-		(at 177.038 258.826 180)
+		(at 177.038 247.396 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13354,7 +13354,7 @@
 		(uuid "2ce10204-a363-4be5-a8cc-a9b9cdd174a1")
 	)
 	(label "GND"
-		(at 222.758 276.606 0)
+		(at 222.758 265.176 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13414,7 +13414,7 @@
 		(uuid "37e6abc5-6a5f-4229-b086-3ad1f8f18b87")
 	)
 	(label "GND"
-		(at 222.758 279.146 0)
+		(at 222.758 267.716 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13604,7 +13604,7 @@
 		(uuid "560a5946-b23f-477d-b859-7c7e4ab4b500")
 	)
 	(label "GND"
-		(at 177.038 274.066 180)
+		(at 177.038 262.636 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13634,7 +13634,7 @@
 		(uuid "5b189bb2-7216-47d3-a321-ed6267ae3507")
 	)
 	(label "+5V SUPPLY"
-		(at 177.038 263.906 180)
+		(at 177.038 252.476 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14034,7 +14034,7 @@
 		(uuid "953762f9-ed1e-4304-bcf0-9d750914f4b2")
 	)
 	(label "GND"
-		(at 177.038 276.606 180)
+		(at 177.038 265.176 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14084,7 +14084,7 @@
 		(uuid "a031ec0d-abc8-4099-83a0-d75a3e5cb4ae")
 	)
 	(label "+12V SUPPLY"
-		(at 177.038 268.986 180)
+		(at 177.038 257.556 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14104,7 +14104,7 @@
 		(uuid "a0f80d25-8c96-4b9c-aa73-e9ed4c83ea25")
 	)
 	(label "GND"
-		(at 177.038 271.526 180)
+		(at 177.038 260.096 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14164,7 +14164,7 @@
 		(uuid "a7427a4d-8e7d-4173-ab33-70cca16c2ff3")
 	)
 	(label "GND"
-		(at 222.758 271.526 0)
+		(at 222.758 260.096 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14264,7 +14264,7 @@
 		(uuid "b6ab3827-7632-43e7-abcb-8442207f34d4")
 	)
 	(label "+5V SUPPLY"
-		(at 222.758 261.366 0)
+		(at 222.758 249.936 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14284,7 +14284,7 @@
 		(uuid "b7d13343-89d5-4596-9ed6-e3cd934a1da9")
 	)
 	(label "+12V SUPPLY"
-		(at 222.758 268.986 0)
+		(at 222.758 257.556 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14404,7 +14404,7 @@
 		(uuid "c2185f43-0ebe-454a-bc83-f6b1cdc1f85d")
 	)
 	(label "+5V SUPPLY"
-		(at 222.758 263.906 0)
+		(at 222.758 252.476 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14554,7 +14554,7 @@
 		(uuid "d7a17e04-4f70-47f7-8697-8f6c37c6fbdc")
 	)
 	(label "+5V SUPPLY"
-		(at 177.038 266.446 180)
+		(at 177.038 255.016 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14624,7 +14624,7 @@
 		(uuid "e2c62f2b-776e-4373-a106-18fdd1520c25")
 	)
 	(label "+5V SUPPLY"
-		(at 177.038 261.366 180)
+		(at 177.038 249.936 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14644,7 +14644,7 @@
 		(uuid "e62b4ffc-849e-473d-bee5-7ae8ab865d87")
 	)
 	(label "+5V SUPPLY"
-		(at 222.758 258.826 0)
+		(at 222.758 247.396 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18427,7 +18427,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OH_Footprints:Molex_Mini-Fit_Jr_5566-10A2_2x05_P4.20mm_Vertical"
+		(property "Footprint" "OH_Footprints:Molex_Mini-Fit_Max_2x05_P4.20mm_Vertical"
 			(at 297.18 176.657 0)
 			(hide yes)
 			(show_name no)
@@ -23192,7 +23192,7 @@
 	)
 	(symbol
 		(lib_id "OH_Interconnect:Conn_01x10_Female-Connector")
-		(at 177.8 267.97 0)
+		(at 177.8 256.54 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -23204,7 +23204,7 @@
 		(fields_autoplaced yes)
 		(uuid "62f74f68-6898-48b7-af1c-92808b285d84")
 		(property "Reference" "ATX_REV_7_J3"
-			(at 178.435 252.73 0)
+			(at 178.435 241.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23214,7 +23214,7 @@
 			)
 		)
 		(property "Value" "ATX ABSIS BACKLIGHT"
-			(at 178.435 255.27 0)
+			(at 178.435 243.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23224,7 +23224,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 177.8 267.97 0)
+			(at 177.8 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23235,7 +23235,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 267.97 0)
+			(at 177.8 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23246,7 +23246,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 177.8 267.97 0)
+			(at 177.8 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23492,7 +23492,7 @@
 	)
 	(symbol
 		(lib_id "OH_Interconnect:Conn_01x10_Female-Connector")
-		(at 221.996 267.97 0)
+		(at 221.996 256.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -23502,7 +23502,7 @@
 		(dnp no)
 		(uuid "719b2dfa-0211-4ae6-8709-40e5e358a168")
 		(property "Reference" "JBL_REV_2.0.0_J1"
-			(at 221.361 252.73 0)
+			(at 221.361 241.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23512,7 +23512,7 @@
 			)
 		)
 		(property "Value" "ATX ABSIS BACKLIGHT"
-			(at 221.361 255.27 0)
+			(at 221.361 243.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23522,7 +23522,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 221.996 267.97 0)
+			(at 221.996 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23533,7 +23533,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 221.996 267.97 0)
+			(at 221.996 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23544,7 +23544,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 221.996 267.97 0)
+			(at 221.996 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
