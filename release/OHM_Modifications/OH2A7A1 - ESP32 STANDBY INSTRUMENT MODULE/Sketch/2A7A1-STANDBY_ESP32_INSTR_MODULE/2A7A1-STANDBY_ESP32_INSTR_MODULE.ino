@@ -62,7 +62,7 @@
 * 32U4 now works as a slave only.   uncomment below to make this device a RS485 SLAVE
 * Be sure to set slave address per INTERCONNECT
 */
-#define DCSBIOS_RS485_SLAVE 2
+#define DCSBIOS_RS485_SLAVE 5
 
 /**
 * If using a SERVO Motor (only used in Radar Altimeter) leave un-commented
