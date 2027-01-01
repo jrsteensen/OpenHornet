@@ -62,10 +62,10 @@ This figure shows the final state of what you should have at the end.
 - Add the ESP32-S3 Zero board inside this compartment. It's made to be press fit inside and requires a bit of force (figure 4).
 - Add two WAGO 221 in there respective location in black and red (figure 4, the wago are not shown). It's supposed to be press fit, but depending on your printer it might not work. Use double sided tape or glue if needed.
 - Add the SARI 2.8" screen at his location
-- Plug the power cable at the UART2 output. You only need the red (5V) and black (GND) cables. Either cut or tighten out of the way the other cables.
+- Connect the power cable to pins 1 (GND) and 2 (5V VBUS) of the 12-pin multifunction connector. Do not supply power through the 3.3V UART or I2C headers. Disconnect external power before connecting USB for programming. Either cut or tighten out of the way the other cables.
 - Add the modified OH2A7A1-500 holder to keep the screen well in place (figure 2). Do not tighten the screws too much, they should be just thigh enough to keep everything not moving, no more.
 - Add the RWR 2.8" screen at his location
-- Plug the power cable at the UART2 output. You only need the red (5V) and black (GND) cables. Either cut or tighten out of the way the other cables.
+- Connect the power cable to pins 1 (GND) and 2 (5V VBUS) of the 12-pin multifunction connector. Do not supply power through the 3.3V UART or I2C headers. Disconnect external power before connecting USB for programming. Either cut or tighten out of the way the other cables.
 - Add the modified OH2A7A1-404 RWR screen support bracket holder to keep the screen well in place. Do not tighten the screws too much, they should be just thigh enough to keep everything not moving, no more.
 
 ![Add new inserts](figs/new_inserts.png)
@@ -86,11 +86,13 @@ Figure 5 shows an example of how it is wired (slightly older version of MODB but
 ![Add OH2A7A1-MODB](figs/wiring.png)
 
 Power the 2.8" screen (SARI/RWR):
-- Plug the 5V red cable directly to the ALE+. You will need to use extension cables for that.
-- Bring the GND black cable into the wago. You will need to use extension cables for that.
+- Plug the 5V red cable of the 12-pin multifunction connector directly to the ALE+. You will need to use extension cables for that.
+- Bring the GND black cable of the 12-pin multifunction connector into the GND wago. You will need to use extension cables for that.
 - **Do not power by USB and UART at the same time**.
 
-Plug your ALE to the ABSIS bus and voilà.
+Plug your ALE to the ABSIS bus and voilà. 
+
+Note that we use the GND Wago for all the screens as the ALE does not provide enough GND for the inputs and the screens.
 
 ## Inputs wiring
 The input are for the physical hardware only (encoders, potentiometer, switch). The gauges will be updated by the HUB. You technically could use the HUB to manage the inputs as well, but as we do need the ALE for power, there is no point to change that. There is no modification in how you should wire the encoders and buttons. Refer to the OpenHornet guidelines.
